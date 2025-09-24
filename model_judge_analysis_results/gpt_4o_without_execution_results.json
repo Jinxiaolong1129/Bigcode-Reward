@@ -1,0 +1,1969 @@
+{
+  "judge_model": "gpt_4o",
+  "output_mode": "without_execution",
+  "n_samples": 115,
+  "classification_metrics": {
+    "accuracy": 0.8434782608695652,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.8434782608695652,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.9150943396226415,
+      0.0
+    ],
+    "support_per_class": [
+      0,
+      0,
+      97,
+      18
+    ],
+    "macro_precision": 0.2108695652173913,
+    "macro_recall": 0.25,
+    "macro_f1": 0.22877358490566038,
+    "micro_precision": 0.8434782608695652,
+    "micro_recall": 0.8434782608695652,
+    "micro_f1": 0.8434782608695652,
+    "cohen_kappa": 0.0,
+    "matthews_corrcoef": 0.0,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        97,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0
+      ]
+    ],
+    "classification_report": {
+      "vote_left": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "vote_right": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "vote_tie": {
+        "precision": 0.8434782608695652,
+        "recall": 1.0,
+        "f1-score": 0.9150943396226415,
+        "support": 97.0
+      },
+      "vote_both_bad": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 18.0
+      },
+      "accuracy": 0.8434782608695652,
+      "macro avg": {
+        "precision": 0.2108695652173913,
+        "recall": 0.25,
+        "f1-score": 0.22877358490566038,
+        "support": 115.0
+      },
+      "weighted avg": {
+        "precision": 0.7114555765595463,
+        "recall": 0.8434782608695652,
+        "f1-score": 0.7718621821164889,
+        "support": 115.0
+      }
+    },
+    "labels": [
+      "vote_left",
+      "vote_right",
+      "vote_tie",
+      "vote_both_bad"
+    ]
+  },
+  "merged_classification_metrics": {
+    "accuracy": 1.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "support_per_class": [
+      0,
+      0,
+      115
+    ],
+    "macro_precision": 0.3333333333333333,
+    "macro_recall": 0.3333333333333333,
+    "macro_f1": 0.3333333333333333,
+    "micro_precision": 1.0,
+    "micro_recall": 1.0,
+    "micro_f1": 1.0,
+    "cohen_kappa": NaN,
+    "matthews_corrcoef": 0.0,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        115
+      ]
+    ],
+    "classification_report": {
+      "vote_left": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "vote_right": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "vote_uncertain": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 115.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 115.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 115.0
+      }
+    },
+    "labels": [
+      "vote_left",
+      "vote_right",
+      "vote_uncertain"
+    ]
+  },
+  "agreement_metrics": {
+    "exact_agreement": 0.8434782608695652,
+    "class_agreement": {
+      "vote_left": 0.0,
+      "vote_right": 0.0,
+      "vote_tie": 1.0,
+      "vote_both_bad": 0.0
+    },
+    "true_distribution": {
+      "vote_tie": 97,
+      "vote_both_bad": 18
+    },
+    "pred_distribution": {
+      "vote_tie": 115
+    }
+  },
+  "predictions": [
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie"
+  ],
+  "true_labels": [
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_tie",
+    "vote_both_bad",
+    "vote_tie"
+  ],
+  "by_classification": {
+    "problem_solving": {
+      "n_samples": 48,
+      "classification_metrics": {
+        "accuracy": 0.9166666666666666,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          0.9166666666666666,
+          0.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          0.9565217391304348,
+          0.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          44,
+          4
+        ],
+        "macro_precision": 0.22916666666666666,
+        "macro_recall": 0.25,
+        "macro_f1": 0.2391304347826087,
+        "micro_precision": 0.9166666666666666,
+        "micro_recall": 0.9166666666666666,
+        "micro_f1": 0.9166666666666666,
+        "cohen_kappa": 0.0,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            44,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_tie": {
+            "precision": 0.9166666666666666,
+            "recall": 1.0,
+            "f1-score": 0.9565217391304348,
+            "support": 44.0
+          },
+          "vote_both_bad": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 4.0
+          },
+          "accuracy": 0.9166666666666666,
+          "macro avg": {
+            "precision": 0.22916666666666666,
+            "recall": 0.25,
+            "f1-score": 0.2391304347826087,
+            "support": 48.0
+          },
+          "weighted avg": {
+            "precision": 0.8402777777777777,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.8768115942028986,
+            "support": 48.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_tie",
+          "vote_both_bad"
+        ]
+      },
+      "merged_classification_metrics": {
+        "accuracy": 1.0,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          48
+        ],
+        "macro_precision": 0.3333333333333333,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.3333333333333333,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "cohen_kappa": NaN,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            48
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_uncertain": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 48.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.3333333333333333,
+            "support": 48.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 48.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_uncertain"
+        ]
+      },
+      "agreement_metrics": {
+        "exact_agreement": 0.9166666666666666,
+        "class_agreement": {
+          "vote_left": 0.0,
+          "vote_right": 0.0,
+          "vote_tie": 1.0,
+          "vote_both_bad": 0.0
+        },
+        "true_distribution": {
+          "vote_tie": 44,
+          "vote_both_bad": 4
+        },
+        "pred_distribution": {
+          "vote_tie": 48
+        }
+      },
+      "predictions": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie"
+      ],
+      "true_labels": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad"
+      ]
+    },
+    "web_development": {
+      "n_samples": 41,
+      "classification_metrics": {
+        "accuracy": 0.8048780487804879,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          0.8048780487804879,
+          0.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          0.8918918918918919,
+          0.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          33,
+          8
+        ],
+        "macro_precision": 0.20121951219512196,
+        "macro_recall": 0.25,
+        "macro_f1": 0.22297297297297297,
+        "micro_precision": 0.8048780487804879,
+        "micro_recall": 0.8048780487804879,
+        "micro_f1": 0.8048780487804879,
+        "cohen_kappa": 0.0,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            33,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_tie": {
+            "precision": 0.8048780487804879,
+            "recall": 1.0,
+            "f1-score": 0.8918918918918919,
+            "support": 33.0
+          },
+          "vote_both_bad": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 8.0
+          },
+          "accuracy": 0.8048780487804879,
+          "macro avg": {
+            "precision": 0.20121951219512196,
+            "recall": 0.25,
+            "f1-score": 0.22297297297297297,
+            "support": 41.0
+          },
+          "weighted avg": {
+            "precision": 0.6478286734086853,
+            "recall": 0.8048780487804879,
+            "f1-score": 0.7178642056690837,
+            "support": 41.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_tie",
+          "vote_both_bad"
+        ]
+      },
+      "merged_classification_metrics": {
+        "accuracy": 1.0,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          41
+        ],
+        "macro_precision": 0.3333333333333333,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.3333333333333333,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "cohen_kappa": NaN,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            41
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_uncertain": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.3333333333333333,
+            "support": 41.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_uncertain"
+        ]
+      },
+      "agreement_metrics": {
+        "exact_agreement": 0.8048780487804879,
+        "class_agreement": {
+          "vote_left": 0.0,
+          "vote_right": 0.0,
+          "vote_tie": 1.0,
+          "vote_both_bad": 0.0
+        },
+        "true_distribution": {
+          "vote_tie": 33,
+          "vote_both_bad": 8
+        },
+        "pred_distribution": {
+          "vote_tie": 41
+        }
+      },
+      "predictions": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie"
+      ],
+      "true_labels": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_both_bad"
+      ]
+    },
+    "diagram_creation": {
+      "n_samples": 3,
+      "classification_metrics": {
+        "accuracy": 0.6666666666666666,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          0.6666666666666666,
+          0.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          0.8,
+          0.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "macro_precision": 0.16666666666666666,
+        "macro_recall": 0.25,
+        "macro_f1": 0.2,
+        "micro_precision": 0.6666666666666666,
+        "micro_recall": 0.6666666666666666,
+        "micro_f1": 0.6666666666666666,
+        "cohen_kappa": 0.0,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_tie": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "vote_both_bad": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.6666666666666666,
+          "macro avg": {
+            "precision": 0.16666666666666666,
+            "recall": 0.25,
+            "f1-score": 0.2,
+            "support": 3.0
+          },
+          "weighted avg": {
+            "precision": 0.4444444444444444,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5333333333333333,
+            "support": 3.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_tie",
+          "vote_both_bad"
+        ]
+      },
+      "merged_classification_metrics": {
+        "accuracy": 1.0,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          3
+        ],
+        "macro_precision": 0.3333333333333333,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.3333333333333333,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "cohen_kappa": NaN,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_uncertain": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.3333333333333333,
+            "support": 3.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_uncertain"
+        ]
+      },
+      "agreement_metrics": {
+        "exact_agreement": 0.6666666666666666,
+        "class_agreement": {
+          "vote_left": 0.0,
+          "vote_right": 0.0,
+          "vote_tie": 1.0,
+          "vote_both_bad": 0.0
+        },
+        "true_distribution": {
+          "vote_tie": 2,
+          "vote_both_bad": 1
+        },
+        "pred_distribution": {
+          "vote_tie": 3
+        }
+      },
+      "predictions": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie"
+      ],
+      "true_labels": [
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie"
+      ]
+    },
+    "scientific_computing": {
+      "n_samples": 9,
+      "classification_metrics": {
+        "accuracy": 0.7777777777777778,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          0.7777777777777778,
+          0.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          0.875,
+          0.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          7,
+          2
+        ],
+        "macro_precision": 0.19444444444444445,
+        "macro_recall": 0.25,
+        "macro_f1": 0.21875,
+        "micro_precision": 0.7777777777777778,
+        "micro_recall": 0.7777777777777778,
+        "micro_f1": 0.7777777777777778,
+        "cohen_kappa": 0.0,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_tie": {
+            "precision": 0.7777777777777778,
+            "recall": 1.0,
+            "f1-score": 0.875,
+            "support": 7.0
+          },
+          "vote_both_bad": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "accuracy": 0.7777777777777778,
+          "macro avg": {
+            "precision": 0.19444444444444445,
+            "recall": 0.25,
+            "f1-score": 0.21875,
+            "support": 9.0
+          },
+          "weighted avg": {
+            "precision": 0.6049382716049383,
+            "recall": 0.7777777777777778,
+            "f1-score": 0.6805555555555556,
+            "support": 9.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_tie",
+          "vote_both_bad"
+        ]
+      },
+      "merged_classification_metrics": {
+        "accuracy": 1.0,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          9
+        ],
+        "macro_precision": 0.3333333333333333,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.3333333333333333,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "cohen_kappa": NaN,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            9
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_uncertain": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 9.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.3333333333333333,
+            "support": 9.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 9.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_uncertain"
+        ]
+      },
+      "agreement_metrics": {
+        "exact_agreement": 0.7777777777777778,
+        "class_agreement": {
+          "vote_left": 0.0,
+          "vote_right": 0.0,
+          "vote_tie": 1.0,
+          "vote_both_bad": 0.0
+        },
+        "true_distribution": {
+          "vote_tie": 7,
+          "vote_both_bad": 2
+        },
+        "pred_distribution": {
+          "vote_tie": 9
+        }
+      },
+      "predictions": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie"
+      ],
+      "true_labels": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie"
+      ]
+    },
+    "game_development": {
+      "n_samples": 10,
+      "classification_metrics": {
+        "accuracy": 0.8,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          0.8,
+          0.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          0.8888888888888888,
+          0.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          8,
+          2
+        ],
+        "macro_precision": 0.2,
+        "macro_recall": 0.25,
+        "macro_f1": 0.2222222222222222,
+        "micro_precision": 0.8,
+        "micro_recall": 0.8,
+        "micro_f1": 0.8,
+        "cohen_kappa": 0.0,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_tie": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 8.0
+          },
+          "vote_both_bad": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "accuracy": 0.8,
+          "macro avg": {
+            "precision": 0.2,
+            "recall": 0.25,
+            "f1-score": 0.2222222222222222,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 0.64,
+            "recall": 0.8,
+            "f1-score": 0.711111111111111,
+            "support": 10.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_tie",
+          "vote_both_bad"
+        ]
+      },
+      "merged_classification_metrics": {
+        "accuracy": 1.0,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          10
+        ],
+        "macro_precision": 0.3333333333333333,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.3333333333333333,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "cohen_kappa": NaN,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_uncertain": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.3333333333333333,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_uncertain"
+        ]
+      },
+      "agreement_metrics": {
+        "exact_agreement": 0.8,
+        "class_agreement": {
+          "vote_left": 0.0,
+          "vote_right": 0.0,
+          "vote_tie": 1.0,
+          "vote_both_bad": 0.0
+        },
+        "true_distribution": {
+          "vote_tie": 8,
+          "vote_both_bad": 2
+        },
+        "pred_distribution": {
+          "vote_tie": 10
+        }
+      },
+      "predictions": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie"
+      ],
+      "true_labels": [
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie"
+      ]
+    },
+    "creative_coding": {
+      "n_samples": 4,
+      "classification_metrics": {
+        "accuracy": 0.75,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          0.75,
+          0.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          0.8571428571428571,
+          0.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          3,
+          1
+        ],
+        "macro_precision": 0.1875,
+        "macro_recall": 0.25,
+        "macro_f1": 0.21428571428571427,
+        "micro_precision": 0.75,
+        "micro_recall": 0.75,
+        "micro_f1": 0.75,
+        "cohen_kappa": 0.0,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_tie": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "vote_both_bad": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.75,
+          "macro avg": {
+            "precision": 0.1875,
+            "recall": 0.25,
+            "f1-score": 0.21428571428571427,
+            "support": 4.0
+          },
+          "weighted avg": {
+            "precision": 0.5625,
+            "recall": 0.75,
+            "f1-score": 0.6428571428571428,
+            "support": 4.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_tie",
+          "vote_both_bad"
+        ]
+      },
+      "merged_classification_metrics": {
+        "accuracy": 1.0,
+        "precision_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "recall_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "f1_per_class": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "support_per_class": [
+          0,
+          0,
+          4
+        ],
+        "macro_precision": 0.3333333333333333,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.3333333333333333,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "cohen_kappa": NaN,
+        "matthews_corrcoef": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "classification_report": {
+          "vote_left": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_right": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "vote_uncertain": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.3333333333333333,
+            "support": 4.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          }
+        },
+        "labels": [
+          "vote_left",
+          "vote_right",
+          "vote_uncertain"
+        ]
+      },
+      "agreement_metrics": {
+        "exact_agreement": 0.75,
+        "class_agreement": {
+          "vote_left": 0.0,
+          "vote_right": 0.0,
+          "vote_tie": 1.0,
+          "vote_both_bad": 0.0
+        },
+        "true_distribution": {
+          "vote_tie": 3,
+          "vote_both_bad": 1
+        },
+        "pred_distribution": {
+          "vote_tie": 4
+        }
+      },
+      "predictions": [
+        "vote_tie",
+        "vote_tie",
+        "vote_tie",
+        "vote_tie"
+      ],
+      "true_labels": [
+        "vote_tie",
+        "vote_both_bad",
+        "vote_tie",
+        "vote_tie"
+      ]
+    }
+  }
+}

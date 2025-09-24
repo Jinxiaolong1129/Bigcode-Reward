@@ -1,0 +1,1905 @@
+ELO Analysis Report (From Hugging Face Data)
+==================================================
+
+Analysis Date: 2025-09-23T17:49:45.799509
+Analysis Type: elo_from_hf_data
+Data Source: Hugging Face cached data
+Total Rating Systems: 31
+Systems Analyzed: Human Votes, gpt_4_1 (with_execution), OpenGVLab_InternVL3_38B (with_execution), OpenGVLab_InternVL3_38B (without_execution), gpt_4_1 (without_execution), OpenGVLab_InternVL3_78B (with_execution), gpt_4_1_mini (without_execution), OpenGVLab_InternVL3_78B (without_execution), gpt_4_1_mini (with_execution), sonnet37v1 (without_execution), qwen2_5_vl_32b (without_execution), XiaomiMiMo_MiMo_VL_7B_RL (with_execution), XiaomiMiMo_MiMo_VL_7B_RL (without_execution), sonnet37v1 (with_execution), qwen2_5_vl_32b (with_execution), qwen2_5_vl_72b (without_execution), qwen2_5_vl_72b (with_execution), sonnet35v2 (without_execution), moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution), sonnet35v2 (with_execution), moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution), sonnet4 (without_execution), gemma_3_27b (with_execution), gemma_3_27b (without_execution), sonnet4 (with_execution), gpt_4o_mini (without_execution), gpt_4o_mini (with_execution), gpt_4o (without_execution), glm_4_5v (without_execution), glm_4_5v (with_execution), gpt_4o (with_execution)
+
+Human Votes vs Model Correlation Ranking:
+============================================================
+Rank  Model System                                     Correlation  P-value    Significance     Models
+----------------------------------------------------------------------------------------------------
+   1  qwen2_5_vl_32b (with_execution)               0.972      0.000  significant          12
+   2  qwen2_5_vl_72b (with_execution)               0.972      0.000  significant          12
+   3  gpt_4o_mini (with_execution)                  0.972      0.000  significant          12
+   4  gpt_4o (without_execution)                    0.965      0.000  significant          12
+   5  glm_4_5v (with_execution)                     0.951      0.000  significant          12
+   6  XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.944      0.000  significant          12
+   7  sonnet35v2 (with_execution)                   0.944      0.000  significant          12
+   8  gpt_4o (with_execution)                       0.944      0.000  significant          12
+   9  OpenGVLab_InternVL3_38B (without_execution)      0.937      0.000  significant          12
+  10  sonnet37v1 (with_execution)                   0.937      0.000  significant          12
+  11  OpenGVLab_InternVL3_78B (without_execution)      0.930      0.000  significant          12
+  12  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.930      0.000  significant          12
+  13  sonnet37v1 (without_execution)                0.916      0.000  significant          12
+  14  qwen2_5_vl_32b (without_execution)            0.916      0.000  significant          12
+  15  glm_4_5v (without_execution)                  0.916      0.000  significant          12
+  16  gpt_4o_mini (without_execution)               0.909      0.000  significant          12
+  17  sonnet35v2 (without_execution)                0.902      0.000  significant          12
+  18  qwen2_5_vl_72b (without_execution)            0.895      0.000  significant          12
+  19  OpenGVLab_InternVL3_38B (with_execution)      0.874      0.000  significant          12
+  20  sonnet4 (without_execution)                   0.867      0.000  significant          12
+  21  gpt_4_1 (without_execution)                   0.860      0.000  significant          12
+  22  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.860      0.000  significant          12
+  23  gemma_3_27b (with_execution)                  0.860      0.000  significant          12
+  24  gemma_3_27b (without_execution)               0.846      0.001  significant          12
+  25  XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.839      0.001  significant          12
+  26  gpt_4_1 (with_execution)                      0.783      0.003  significant          12
+  27  gpt_4_1_mini (with_execution)                 0.776      0.003  significant          12
+  28  sonnet4 (with_execution)                      0.776      0.003  significant          12
+  29  gpt_4_1_mini (without_execution)              0.769      0.003  significant          12
+  30  OpenGVLab_InternVL3_78B (with_execution)      0.587      0.045  significant          12
+
+
+Mode Comparisons (with_execution vs without_execution):
+--------------------------------------------------
+
+qwen2_5_vl_32b:
+  Spearman r = 0.944, p = 0.000 (significant)
+  Common models: 12
+
+gpt_4_1_mini:
+  Spearman r = 0.986, p = 0.000 (significant)
+  Common models: 12
+
+OpenGVLab_InternVL3_78B:
+  Spearman r = 0.643, p = 0.024 (significant)
+  Common models: 12
+
+OpenGVLab_InternVL3_38B:
+  Spearman r = 0.888, p = 0.000 (significant)
+  Common models: 12
+
+gpt_4o:
+  Spearman r = 0.965, p = 0.000 (significant)
+  Common models: 12
+
+gpt_4_1:
+  Spearman r = 0.944, p = 0.000 (significant)
+  Common models: 12
+
+XiaomiMiMo_MiMo_VL_7B_RL:
+  Spearman r = 0.923, p = 0.000 (significant)
+  Common models: 12
+
+gpt_4o_mini:
+  Spearman r = 0.944, p = 0.000 (significant)
+  Common models: 12
+
+sonnet35v2:
+  Spearman r = 0.958, p = 0.000 (significant)
+  Common models: 12
+
+sonnet37v1:
+  Spearman r = 0.993, p = 0.000 (significant)
+  Common models: 12
+
+moonshotai_Kimi_VL_A3B_Thinking_2506:
+  Spearman r = 0.958, p = 0.000 (significant)
+  Common models: 12
+
+glm_4_5v:
+  Spearman r = 0.944, p = 0.000 (significant)
+  Common models: 12
+
+gemma_3_27b:
+  Spearman r = 0.937, p = 0.000 (significant)
+  Common models: 12
+
+qwen2_5_vl_72b:
+  Spearman r = 0.930, p = 0.000 (significant)
+  Common models: 12
+
+sonnet4:
+  Spearman r = 0.944, p = 0.000 (significant)
+  Common models: 12
+
+
+With Execution Mode - Judge Model Correlation Ranking:
+============================================================
+ 1. gpt_4_1_mini vs sonnet4             r =  1.000, p =  0.000 (not significant), n = 12
+ 2. qwen2_5_vl_32b vs qwen2_5_vl_72b    r =  1.000, p =  0.000 (not significant), n = 12
+ 3. gpt_4_1 vs gpt_4_1_mini             r =  0.993, p =  0.000 (significant    ), n = 12
+ 4. gpt_4_1 vs sonnet4                  r =  0.993, p =  0.000 (significant    ), n = 12
+ 5. sonnet37v1 vs sonnet35v2            r =  0.986, p =  0.000 (significant    ), n = 12
+ 6. sonnet37v1 vs gpt_4o                r =  0.986, p =  0.000 (significant    ), n = 12
+ 7. qwen2_5_vl_32b vs gpt_4o_mini       r =  0.986, p =  0.000 (significant    ), n = 12
+ 8. qwen2_5_vl_72b vs gpt_4o_mini       r =  0.986, p =  0.000 (significant    ), n = 12
+ 9. sonnet35v2 vs gpt_4o                r =  0.986, p =  0.000 (significant    ), n = 12
+10. sonnet37v1 vs glm_4_5v              r =  0.979, p =  0.000 (significant    ), n = 12
+11. qwen2_5_vl_32b vs glm_4_5v          r =  0.979, p =  0.000 (significant    ), n = 12
+12. qwen2_5_vl_72b vs glm_4_5v          r =  0.979, p =  0.000 (significant    ), n = 12
+13. glm_4_5v vs gpt_4o                  r =  0.979, p =  0.000 (significant    ), n = 12
+14. sonnet37v1 vs qwen2_5_vl_32b        r =  0.972, p =  0.000 (significant    ), n = 12
+15. sonnet37v1 vs qwen2_5_vl_72b        r =  0.972, p =  0.000 (significant    ), n = 12
+16. qwen2_5_vl_32b vs sonnet35v2        r =  0.972, p =  0.000 (significant    ), n = 12
+17. qwen2_5_vl_32b vs gpt_4o            r =  0.972, p =  0.000 (significant    ), n = 12
+18. qwen2_5_vl_72b vs sonnet35v2        r =  0.972, p =  0.000 (significant    ), n = 12
+19. qwen2_5_vl_72b vs gpt_4o            r =  0.972, p =  0.000 (significant    ), n = 12
+20. XiaomiMiMo_MiMo_VL_7B_RL vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.965, p =  0.000 (significant    ), n = 12
+21. sonnet35v2 vs glm_4_5v              r =  0.965, p =  0.000 (significant    ), n = 12
+22. gpt_4o_mini vs glm_4_5v             r =  0.965, p =  0.000 (significant    ), n = 12
+23. XiaomiMiMo_MiMo_VL_7B_RL vs gpt_4o  r =  0.944, p =  0.000 (significant    ), n = 12
+24. sonnet35v2 vs gemma_3_27b           r =  0.944, p =  0.000 (significant    ), n = 12
+25. sonnet35v2 vs gpt_4o_mini           r =  0.944, p =  0.000 (significant    ), n = 12
+26. gpt_4o_mini vs gpt_4o               r =  0.944, p =  0.000 (significant    ), n = 12
+27. OpenGVLab_InternVL3_38B vs sonnet35v2 r =  0.937, p =  0.000 (significant    ), n = 12
+28. sonnet37v1 vs gpt_4o_mini           r =  0.937, p =  0.000 (significant    ), n = 12
+29. gemma_3_27b vs gpt_4o               r =  0.937, p =  0.000 (significant    ), n = 12
+30. qwen2_5_vl_32b vs gemma_3_27b       r =  0.930, p =  0.000 (significant    ), n = 12
+31. qwen2_5_vl_72b vs gemma_3_27b       r =  0.930, p =  0.000 (significant    ), n = 12
+32. OpenGVLab_InternVL3_38B vs sonnet37v1 r =  0.923, p =  0.000 (significant    ), n = 12
+33. OpenGVLab_InternVL3_38B vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.923, p =  0.000 (significant    ), n = 12
+34. XiaomiMiMo_MiMo_VL_7B_RL vs gemma_3_27b r =  0.923, p =  0.000 (significant    ), n = 12
+35. sonnet37v1 vs gemma_3_27b           r =  0.923, p =  0.000 (significant    ), n = 12
+36. sonnet35v2 vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.923, p =  0.000 (significant    ), n = 12
+37. moonshotai_Kimi_VL_A3B_Thinking_2506 vs gpt_4o r =  0.923, p =  0.000 (significant    ), n = 12
+38. OpenGVLab_InternVL3_38B vs gpt_4o   r =  0.916, p =  0.000 (significant    ), n = 12
+39. gpt_4_1_mini vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.916, p =  0.000 (significant    ), n = 12
+40. XiaomiMiMo_MiMo_VL_7B_RL vs sonnet37v1 r =  0.916, p =  0.000 (significant    ), n = 12
+41. XiaomiMiMo_MiMo_VL_7B_RL vs sonnet35v2 r =  0.916, p =  0.000 (significant    ), n = 12
+42. XiaomiMiMo_MiMo_VL_7B_RL vs sonnet4 r =  0.916, p =  0.000 (significant    ), n = 12
+43. sonnet37v1 vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.916, p =  0.000 (significant    ), n = 12
+44. moonshotai_Kimi_VL_A3B_Thinking_2506 vs glm_4_5v r =  0.916, p =  0.000 (significant    ), n = 12
+45. gpt_4_1 vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.909, p =  0.000 (significant    ), n = 12
+46. XiaomiMiMo_MiMo_VL_7B_RL vs glm_4_5v r =  0.909, p =  0.000 (significant    ), n = 12
+47. gpt_4_1 vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.902, p =  0.000 (significant    ), n = 12
+48. moonshotai_Kimi_VL_A3B_Thinking_2506 vs gemma_3_27b r =  0.902, p =  0.000 (significant    ), n = 12
+49. gemma_3_27b vs gpt_4o_mini          r =  0.902, p =  0.000 (significant    ), n = 12
+50. OpenGVLab_InternVL3_38B vs gemma_3_27b r =  0.895, p =  0.000 (significant    ), n = 12
+51. gpt_4_1_mini vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.895, p =  0.000 (significant    ), n = 12
+52. qwen2_5_vl_32b vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.895, p =  0.000 (significant    ), n = 12
+53. qwen2_5_vl_72b vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.895, p =  0.000 (significant    ), n = 12
+54. moonshotai_Kimi_VL_A3B_Thinking_2506 vs sonnet4 r =  0.895, p =  0.000 (significant    ), n = 12
+55. gemma_3_27b vs glm_4_5v             r =  0.895, p =  0.000 (significant    ), n = 12
+56. OpenGVLab_InternVL3_38B vs glm_4_5v r =  0.888, p =  0.000 (significant    ), n = 12
+57. XiaomiMiMo_MiMo_VL_7B_RL vs qwen2_5_vl_32b r =  0.888, p =  0.000 (significant    ), n = 12
+58. XiaomiMiMo_MiMo_VL_7B_RL vs qwen2_5_vl_72b r =  0.888, p =  0.000 (significant    ), n = 12
+59. OpenGVLab_InternVL3_38B vs qwen2_5_vl_32b r =  0.881, p =  0.000 (significant    ), n = 12
+60. OpenGVLab_InternVL3_38B vs qwen2_5_vl_72b r =  0.881, p =  0.000 (significant    ), n = 12
+61. OpenGVLab_InternVL3_38B vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.874, p =  0.000 (significant    ), n = 12
+62. OpenGVLab_InternVL3_38B vs gpt_4o_mini r =  0.867, p =  0.000 (significant    ), n = 12
+63. gpt_4_1_mini vs gpt_4o              r =  0.867, p =  0.000 (significant    ), n = 12
+64. moonshotai_Kimi_VL_A3B_Thinking_2506 vs gpt_4o_mini r =  0.867, p =  0.000 (significant    ), n = 12
+65. sonnet4 vs gpt_4o                   r =  0.867, p =  0.000 (significant    ), n = 12
+66. gpt_4_1 vs OpenGVLab_InternVL3_38B  r =  0.860, p =  0.000 (significant    ), n = 12
+67. gpt_4_1 vs sonnet37v1               r =  0.860, p =  0.000 (significant    ), n = 12
+68. gpt_4_1 vs gpt_4o                   r =  0.860, p =  0.000 (significant    ), n = 12
+69. gpt_4_1_mini vs sonnet37v1          r =  0.853, p =  0.000 (significant    ), n = 12
+70. sonnet37v1 vs sonnet4               r =  0.853, p =  0.000 (significant    ), n = 12
+71. gpt_4_1 vs glm_4_5v                 r =  0.846, p =  0.001 (significant    ), n = 12
+72. OpenGVLab_InternVL3_38B vs gpt_4_1_mini r =  0.846, p =  0.001 (significant    ), n = 12
+73. OpenGVLab_InternVL3_38B vs sonnet4  r =  0.846, p =  0.001 (significant    ), n = 12
+74. gpt_4_1_mini vs gemma_3_27b         r =  0.846, p =  0.001 (significant    ), n = 12
+75. XiaomiMiMo_MiMo_VL_7B_RL vs gpt_4o_mini r =  0.846, p =  0.001 (significant    ), n = 12
+76. gemma_3_27b vs sonnet4              r =  0.846, p =  0.001 (significant    ), n = 12
+77. gpt_4_1 vs sonnet35v2               r =  0.839, p =  0.001 (significant    ), n = 12
+78. gpt_4_1 vs gemma_3_27b              r =  0.839, p =  0.001 (significant    ), n = 12
+79. gpt_4_1_mini vs glm_4_5v            r =  0.839, p =  0.001 (significant    ), n = 12
+80. sonnet4 vs glm_4_5v                 r =  0.839, p =  0.001 (significant    ), n = 12
+81. gpt_4_1_mini vs sonnet35v2          r =  0.832, p =  0.001 (significant    ), n = 12
+82. sonnet35v2 vs sonnet4               r =  0.832, p =  0.001 (significant    ), n = 12
+83. gpt_4_1 vs qwen2_5_vl_32b           r =  0.811, p =  0.001 (significant    ), n = 12
+84. gpt_4_1 vs qwen2_5_vl_72b           r =  0.811, p =  0.001 (significant    ), n = 12
+85. gpt_4_1_mini vs qwen2_5_vl_32b      r =  0.804, p =  0.002 (significant    ), n = 12
+86. gpt_4_1_mini vs qwen2_5_vl_72b      r =  0.804, p =  0.002 (significant    ), n = 12
+87. qwen2_5_vl_32b vs sonnet4           r =  0.804, p =  0.002 (significant    ), n = 12
+88. qwen2_5_vl_72b vs sonnet4           r =  0.804, p =  0.002 (significant    ), n = 12
+89. gpt_4_1 vs gpt_4o_mini              r =  0.755, p =  0.005 (significant    ), n = 12
+90. gpt_4_1_mini vs gpt_4o_mini         r =  0.748, p =  0.005 (significant    ), n = 12
+91. sonnet4 vs gpt_4o_mini              r =  0.748, p =  0.005 (significant    ), n = 12
+92. OpenGVLab_InternVL3_78B vs gemma_3_27b r =  0.713, p =  0.009 (significant    ), n = 12
+93. OpenGVLab_InternVL3_78B vs qwen2_5_vl_32b r =  0.629, p =  0.028 (significant    ), n = 12
+94. OpenGVLab_InternVL3_78B vs qwen2_5_vl_72b r =  0.629, p =  0.028 (significant    ), n = 12
+95. gpt_4_1 vs OpenGVLab_InternVL3_78B  r =  0.622, p =  0.031 (significant    ), n = 12
+96. OpenGVLab_InternVL3_78B vs sonnet35v2 r =  0.615, p =  0.033 (significant    ), n = 12
+97. OpenGVLab_InternVL3_78B vs gpt_4o_mini r =  0.601, p =  0.039 (significant    ), n = 12
+98. OpenGVLab_InternVL3_38B vs OpenGVLab_InternVL3_78B r =  0.594, p =  0.042 (significant    ), n = 12
+99. OpenGVLab_InternVL3_78B vs gpt_4_1_mini r =  0.587, p =  0.045 (significant    ), n = 12
+100. OpenGVLab_InternVL3_78B vs sonnet4  r =  0.587, p =  0.045 (significant    ), n = 12
+101. OpenGVLab_InternVL3_78B vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.580, p =  0.048 (significant    ), n = 12
+102. OpenGVLab_InternVL3_78B vs sonnet37v1 r =  0.573, p =  0.051 (not significant), n = 12
+103. OpenGVLab_InternVL3_78B vs gpt_4o   r =  0.545, p =  0.067 (not significant), n = 12
+104. OpenGVLab_InternVL3_78B vs glm_4_5v r =  0.538, p =  0.071 (not significant), n = 12
+105. OpenGVLab_InternVL3_78B vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.531, p =  0.075 (not significant), n = 12
+
+
+Without Execution Mode - Judge Model Correlation Ranking:
+============================================================
+ 1. gpt_4_1 vs sonnet4                  r =  0.993, p =  0.000 (significant    ), n = 12
+ 2. OpenGVLab_InternVL3_38B vs gpt_4o   r =  0.986, p =  0.000 (significant    ), n = 12
+ 3. OpenGVLab_InternVL3_78B vs qwen2_5_vl_32b r =  0.986, p =  0.000 (significant    ), n = 12
+ 4. OpenGVLab_InternVL3_78B vs glm_4_5v r =  0.986, p =  0.000 (significant    ), n = 12
+ 5. qwen2_5_vl_72b vs sonnet35v2        r =  0.986, p =  0.000 (significant    ), n = 12
+ 6. OpenGVLab_InternVL3_38B vs glm_4_5v r =  0.979, p =  0.000 (significant    ), n = 12
+ 7. qwen2_5_vl_32b vs qwen2_5_vl_72b    r =  0.979, p =  0.000 (significant    ), n = 12
+ 8. qwen2_5_vl_32b vs gemma_3_27b       r =  0.979, p =  0.000 (significant    ), n = 12
+ 9. sonnet35v2 vs gpt_4o_mini           r =  0.979, p =  0.000 (significant    ), n = 12
+10. OpenGVLab_InternVL3_78B vs qwen2_5_vl_72b r =  0.972, p =  0.000 (significant    ), n = 12
+11. OpenGVLab_InternVL3_78B vs sonnet35v2 r =  0.972, p =  0.000 (significant    ), n = 12
+12. qwen2_5_vl_32b vs sonnet35v2        r =  0.972, p =  0.000 (significant    ), n = 12
+13. qwen2_5_vl_32b vs gpt_4o_mini       r =  0.972, p =  0.000 (significant    ), n = 12
+14. qwen2_5_vl_72b vs gpt_4o_mini       r =  0.972, p =  0.000 (significant    ), n = 12
+15. sonnet35v2 vs glm_4_5v              r =  0.972, p =  0.000 (significant    ), n = 12
+16. OpenGVLab_InternVL3_38B vs OpenGVLab_InternVL3_78B r =  0.965, p =  0.000 (significant    ), n = 12
+17. OpenGVLab_InternVL3_78B vs gpt_4o_mini r =  0.965, p =  0.000 (significant    ), n = 12
+18. OpenGVLab_InternVL3_78B vs gpt_4o   r =  0.965, p =  0.000 (significant    ), n = 12
+19. qwen2_5_vl_32b vs glm_4_5v          r =  0.965, p =  0.000 (significant    ), n = 12
+20. XiaomiMiMo_MiMo_VL_7B_RL vs gpt_4o  r =  0.965, p =  0.000 (significant    ), n = 12
+21. gpt_4o_mini vs glm_4_5v             r =  0.965, p =  0.000 (significant    ), n = 12
+22. gpt_4o vs glm_4_5v                  r =  0.965, p =  0.000 (significant    ), n = 12
+23. OpenGVLab_InternVL3_78B vs gemma_3_27b r =  0.958, p =  0.000 (significant    ), n = 12
+24. qwen2_5_vl_72b vs gemma_3_27b       r =  0.958, p =  0.000 (significant    ), n = 12
+25. qwen2_5_vl_72b vs glm_4_5v          r =  0.958, p =  0.000 (significant    ), n = 12
+26. OpenGVLab_InternVL3_38B vs sonnet35v2 r =  0.951, p =  0.000 (significant    ), n = 12
+27. sonnet37v1 vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.951, p =  0.000 (significant    ), n = 12
+28. sonnet37v1 vs gpt_4o                r =  0.951, p =  0.000 (significant    ), n = 12
+29. XiaomiMiMo_MiMo_VL_7B_RL vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.951, p =  0.000 (significant    ), n = 12
+30. moonshotai_Kimi_VL_A3B_Thinking_2506 vs glm_4_5v r =  0.951, p =  0.000 (significant    ), n = 12
+31. gemma_3_27b vs gpt_4o_mini          r =  0.951, p =  0.000 (significant    ), n = 12
+32. OpenGVLab_InternVL3_38B vs qwen2_5_vl_32b r =  0.944, p =  0.000 (significant    ), n = 12
+33. OpenGVLab_InternVL3_38B vs gpt_4o_mini r =  0.944, p =  0.000 (significant    ), n = 12
+34. gpt_4_1 vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.944, p =  0.000 (significant    ), n = 12
+35. OpenGVLab_InternVL3_78B vs sonnet37v1 r =  0.944, p =  0.000 (significant    ), n = 12
+36. sonnet37v1 vs glm_4_5v              r =  0.944, p =  0.000 (significant    ), n = 12
+37. sonnet35v2 vs gemma_3_27b           r =  0.944, p =  0.000 (significant    ), n = 12
+38. OpenGVLab_InternVL3_38B vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.937, p =  0.000 (significant    ), n = 12
+39. OpenGVLab_InternVL3_38B vs qwen2_5_vl_72b r =  0.937, p =  0.000 (significant    ), n = 12
+40. gpt_4_1 vs gpt_4_1_mini             r =  0.937, p =  0.000 (significant    ), n = 12
+41. OpenGVLab_InternVL3_78B vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.937, p =  0.000 (significant    ), n = 12
+42. sonnet37v1 vs sonnet4               r =  0.937, p =  0.000 (significant    ), n = 12
+43. qwen2_5_vl_32b vs gpt_4o            r =  0.937, p =  0.000 (significant    ), n = 12
+44. XiaomiMiMo_MiMo_VL_7B_RL vs glm_4_5v r =  0.937, p =  0.000 (significant    ), n = 12
+45. sonnet35v2 vs gpt_4o                r =  0.937, p =  0.000 (significant    ), n = 12
+46. moonshotai_Kimi_VL_A3B_Thinking_2506 vs gpt_4o r =  0.937, p =  0.000 (significant    ), n = 12
+47. OpenGVLab_InternVL3_38B vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.930, p =  0.000 (significant    ), n = 12
+48. gpt_4_1 vs sonnet37v1               r =  0.930, p =  0.000 (significant    ), n = 12
+49. OpenGVLab_InternVL3_78B vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.930, p =  0.000 (significant    ), n = 12
+50. sonnet37v1 vs qwen2_5_vl_72b        r =  0.930, p =  0.000 (significant    ), n = 12
+51. sonnet37v1 vs sonnet35v2            r =  0.930, p =  0.000 (significant    ), n = 12
+52. qwen2_5_vl_32b vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.930, p =  0.000 (significant    ), n = 12
+53. XiaomiMiMo_MiMo_VL_7B_RL vs sonnet4 r =  0.930, p =  0.000 (significant    ), n = 12
+54. sonnet4 vs gpt_4o                   r =  0.930, p =  0.000 (significant    ), n = 12
+55. sonnet4 vs glm_4_5v                 r =  0.930, p =  0.000 (significant    ), n = 12
+56. gemma_3_27b vs glm_4_5v             r =  0.930, p =  0.000 (significant    ), n = 12
+57. OpenGVLab_InternVL3_38B vs sonnet37v1 r =  0.923, p =  0.000 (significant    ), n = 12
+58. gpt_4_1 vs gpt_4o                   r =  0.923, p =  0.000 (significant    ), n = 12
+59. gpt_4_1 vs glm_4_5v                 r =  0.923, p =  0.000 (significant    ), n = 12
+60. gpt_4_1_mini vs sonnet4             r =  0.923, p =  0.000 (significant    ), n = 12
+61. XiaomiMiMo_MiMo_VL_7B_RL vs sonnet35v2 r =  0.923, p =  0.000 (significant    ), n = 12
+62. qwen2_5_vl_72b vs gpt_4o            r =  0.923, p =  0.000 (significant    ), n = 12
+63. moonshotai_Kimi_VL_A3B_Thinking_2506 vs sonnet4 r =  0.923, p =  0.000 (significant    ), n = 12
+64. gpt_4_1 vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.916, p =  0.000 (significant    ), n = 12
+65. sonnet37v1 vs qwen2_5_vl_32b        r =  0.916, p =  0.000 (significant    ), n = 12
+66. sonnet37v1 vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.916, p =  0.000 (significant    ), n = 12
+67. sonnet35v2 vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.916, p =  0.000 (significant    ), n = 12
+68. moonshotai_Kimi_VL_A3B_Thinking_2506 vs gpt_4o_mini r =  0.916, p =  0.000 (significant    ), n = 12
+69. gpt_4o_mini vs gpt_4o               r =  0.916, p =  0.000 (significant    ), n = 12
+70. OpenGVLab_InternVL3_38B vs sonnet4  r =  0.909, p =  0.000 (significant    ), n = 12
+71. OpenGVLab_InternVL3_38B vs gpt_4_1  r =  0.902, p =  0.000 (significant    ), n = 12
+72. OpenGVLab_InternVL3_78B vs sonnet4  r =  0.902, p =  0.000 (significant    ), n = 12
+73. qwen2_5_vl_32b vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.902, p =  0.000 (significant    ), n = 12
+74. gpt_4_1 vs OpenGVLab_InternVL3_78B  r =  0.895, p =  0.000 (significant    ), n = 12
+75. XiaomiMiMo_MiMo_VL_7B_RL vs qwen2_5_vl_72b r =  0.895, p =  0.000 (significant    ), n = 12
+76. XiaomiMiMo_MiMo_VL_7B_RL vs gpt_4o_mini r =  0.888, p =  0.000 (significant    ), n = 12
+77. sonnet35v2 vs sonnet4               r =  0.888, p =  0.000 (significant    ), n = 12
+78. OpenGVLab_InternVL3_38B vs gemma_3_27b r =  0.881, p =  0.000 (significant    ), n = 12
+79. gpt_4_1 vs sonnet35v2               r =  0.881, p =  0.000 (significant    ), n = 12
+80. sonnet37v1 vs gpt_4o_mini           r =  0.881, p =  0.000 (significant    ), n = 12
+81. qwen2_5_vl_72b vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.874, p =  0.000 (significant    ), n = 12
+82. sonnet37v1 vs gemma_3_27b           r =  0.867, p =  0.000 (significant    ), n = 12
+83. XiaomiMiMo_MiMo_VL_7B_RL vs gemma_3_27b r =  0.867, p =  0.000 (significant    ), n = 12
+84. gemma_3_27b vs gpt_4o               r =  0.867, p =  0.000 (significant    ), n = 12
+85. gpt_4_1 vs qwen2_5_vl_32b           r =  0.860, p =  0.000 (significant    ), n = 12
+86. qwen2_5_vl_32b vs sonnet4           r =  0.853, p =  0.000 (significant    ), n = 12
+87. moonshotai_Kimi_VL_A3B_Thinking_2506 vs gemma_3_27b r =  0.853, p =  0.000 (significant    ), n = 12
+88. gpt_4_1_mini vs XiaomiMiMo_MiMo_VL_7B_RL r =  0.846, p =  0.001 (significant    ), n = 12
+89. qwen2_5_vl_72b vs sonnet4           r =  0.846, p =  0.001 (significant    ), n = 12
+90. gpt_4_1 vs qwen2_5_vl_72b           r =  0.839, p =  0.001 (significant    ), n = 12
+91. gpt_4_1_mini vs sonnet37v1          r =  0.839, p =  0.001 (significant    ), n = 12
+92. sonnet4 vs gpt_4o_mini              r =  0.839, p =  0.001 (significant    ), n = 12
+93. gpt_4_1 vs gpt_4o_mini              r =  0.832, p =  0.001 (significant    ), n = 12
+94. gpt_4_1 vs gemma_3_27b              r =  0.825, p =  0.001 (significant    ), n = 12
+95. sonnet4 vs gemma_3_27b              r =  0.818, p =  0.001 (significant    ), n = 12
+96. gpt_4_1_mini vs gpt_4o              r =  0.811, p =  0.001 (significant    ), n = 12
+97. gpt_4_1_mini vs moonshotai_Kimi_VL_A3B_Thinking_2506 r =  0.769, p =  0.003 (significant    ), n = 12
+98. OpenGVLab_InternVL3_38B vs gpt_4_1_mini r =  0.762, p =  0.004 (significant    ), n = 12
+99. gpt_4_1_mini vs glm_4_5v            r =  0.762, p =  0.004 (significant    ), n = 12
+100. gpt_4_1_mini vs OpenGVLab_InternVL3_78B r =  0.734, p =  0.007 (significant    ), n = 12
+101. gpt_4_1_mini vs sonnet35v2          r =  0.720, p =  0.008 (significant    ), n = 12
+102. gpt_4_1_mini vs qwen2_5_vl_32b      r =  0.699, p =  0.011 (significant    ), n = 12
+103. gpt_4_1_mini vs qwen2_5_vl_72b      r =  0.685, p =  0.014 (significant    ), n = 12
+104. gpt_4_1_mini vs gemma_3_27b         r =  0.664, p =  0.018 (significant    ), n = 12
+105. gpt_4_1_mini vs gpt_4o_mini         r =  0.650, p =  0.022 (significant    ), n = 12
+
+
+All Systems Correlation Ranking (Including Human Votes):
+======================================================================
+Rank  System Pair                                              Correlation  P-value    Significance     Models
+--------------------------------------------------------------------------------------------------------------
+   1  gpt_4_1_mini (with_execution) vs sonnet4 (with_execution)      1.000      0.000  not significant      12
+   2  qwen2_5_vl_32b (with_execution) vs qwen2_5_vl_72b (with_execution)      1.000      0.000  not significant      12
+   3  gpt_4_1 (with_execution) vs gpt_4_1_mini (with_execution)      0.993      0.000  significant          12
+   4  gpt_4_1 (with_execution) vs sonnet4 (with_execution)      0.993      0.000  significant          12
+   5  gpt_4_1 (without_execution) vs sonnet4 (without_execution)      0.993      0.000  significant          12
+   6  sonnet37v1 (without_execution) vs sonnet37v1 (with_execution)      0.993      0.000  significant          12
+   7  OpenGVLab_InternVL3_38B (without_execution) vs gpt_4o (without_execution)      0.986      0.000  significant          12
+   8  gpt_4_1_mini (without_execution) vs gpt_4_1_mini (with_execution)      0.986      0.000  significant          12
+   9  gpt_4_1_mini (without_execution) vs sonnet4 (with_execution)      0.986      0.000  significant          12
+  10  OpenGVLab_InternVL3_78B (without_execution) vs qwen2_5_vl_32b (without_execution)      0.986      0.000  significant          12
+  11  OpenGVLab_InternVL3_78B (without_execution) vs sonnet35v2 (with_execution)      0.986      0.000  significant          12
+  12  OpenGVLab_InternVL3_78B (without_execution) vs glm_4_5v (without_execution)      0.986      0.000  significant          12
+  13  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs gpt_4o (with_execution)      0.986      0.000  significant          12
+  14  sonnet37v1 (with_execution) vs sonnet35v2 (with_execution)      0.986      0.000  significant          12
+  15  sonnet37v1 (with_execution) vs gpt_4o (with_execution)      0.986      0.000  significant          12
+  16  qwen2_5_vl_32b (with_execution) vs gpt_4o_mini (with_execution)      0.986      0.000  significant          12
+  17  qwen2_5_vl_72b (without_execution) vs sonnet35v2 (without_execution)      0.986      0.000  significant          12
+  18  qwen2_5_vl_72b (with_execution) vs gpt_4o_mini (with_execution)      0.986      0.000  significant          12
+  19  sonnet35v2 (with_execution) vs glm_4_5v (without_execution)      0.986      0.000  significant          12
+  20  sonnet35v2 (with_execution) vs gpt_4o (with_execution)      0.986      0.000  significant          12
+  21  OpenGVLab_InternVL3_38B (without_execution) vs glm_4_5v (without_execution)      0.979      0.000  significant          12
+  22  qwen2_5_vl_32b (without_execution) vs qwen2_5_vl_72b (without_execution)      0.979      0.000  significant          12
+  23  qwen2_5_vl_32b (without_execution) vs gemma_3_27b (without_execution)      0.979      0.000  significant          12
+  24  sonnet37v1 (with_execution) vs glm_4_5v (with_execution)      0.979      0.000  significant          12
+  25  qwen2_5_vl_32b (with_execution) vs glm_4_5v (with_execution)      0.979      0.000  significant          12
+  26  qwen2_5_vl_72b (with_execution) vs glm_4_5v (with_execution)      0.979      0.000  significant          12
+  27  sonnet35v2 (without_execution) vs gpt_4o_mini (without_execution)      0.979      0.000  significant          12
+  28  sonnet35v2 (with_execution) vs gpt_4o (without_execution)      0.979      0.000  significant          12
+  29  glm_4_5v (with_execution) vs gpt_4o (with_execution)      0.979      0.000  significant          12
+  30  Human Votes vs qwen2_5_vl_32b (with_execution)          0.972      0.000  significant          12
+  31  Human Votes vs qwen2_5_vl_72b (with_execution)          0.972      0.000  significant          12
+  32  Human Votes vs gpt_4o_mini (with_execution)             0.972      0.000  significant          12
+  33  gpt_4_1 (with_execution) vs gpt_4_1_mini (without_execution)      0.972      0.000  significant          12
+  34  OpenGVLab_InternVL3_78B (without_execution) vs qwen2_5_vl_72b (without_execution)      0.972      0.000  significant          12
+  35  OpenGVLab_InternVL3_78B (without_execution) vs sonnet35v2 (without_execution)      0.972      0.000  significant          12
+  36  sonnet37v1 (without_execution) vs sonnet35v2 (with_execution)      0.972      0.000  significant          12
+  37  sonnet37v1 (without_execution) vs gpt_4o (with_execution)      0.972      0.000  significant          12
+  38  qwen2_5_vl_32b (without_execution) vs sonnet35v2 (without_execution)      0.972      0.000  significant          12
+  39  qwen2_5_vl_32b (without_execution) vs gpt_4o_mini (without_execution)      0.972      0.000  significant          12
+  40  sonnet37v1 (with_execution) vs qwen2_5_vl_32b (with_execution)      0.972      0.000  significant          12
+  41  sonnet37v1 (with_execution) vs qwen2_5_vl_72b (with_execution)      0.972      0.000  significant          12
+  42  qwen2_5_vl_32b (with_execution) vs sonnet35v2 (with_execution)      0.972      0.000  significant          12
+  43  qwen2_5_vl_32b (with_execution) vs gpt_4o (with_execution)      0.972      0.000  significant          12
+  44  qwen2_5_vl_72b (without_execution) vs gpt_4o_mini (without_execution)      0.972      0.000  significant          12
+  45  qwen2_5_vl_72b (with_execution) vs sonnet35v2 (with_execution)      0.972      0.000  significant          12
+  46  qwen2_5_vl_72b (with_execution) vs gpt_4o (with_execution)      0.972      0.000  significant          12
+  47  sonnet35v2 (without_execution) vs glm_4_5v (without_execution)      0.972      0.000  significant          12
+  48  Human Votes vs gpt_4o (without_execution)               0.965      0.000  significant          12
+  49  OpenGVLab_InternVL3_38B (without_execution) vs OpenGVLab_InternVL3_78B (without_execution)      0.965      0.000  significant          12
+  50  OpenGVLab_InternVL3_38B (without_execution) vs sonnet35v2 (with_execution)      0.965      0.000  significant          12
+  51  gpt_4_1 (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.965      0.000  significant          12
+  52  OpenGVLab_InternVL3_78B (without_execution) vs gpt_4o_mini (without_execution)      0.965      0.000  significant          12
+  53  OpenGVLab_InternVL3_78B (without_execution) vs gpt_4o (without_execution)      0.965      0.000  significant          12
+  54  sonnet37v1 (without_execution) vs glm_4_5v (with_execution)      0.965      0.000  significant          12
+  55  qwen2_5_vl_32b (without_execution) vs glm_4_5v (without_execution)      0.965      0.000  significant          12
+  56  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.965      0.000  significant          12
+  57  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs sonnet35v2 (with_execution)      0.965      0.000  significant          12
+  58  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs gpt_4o (without_execution)      0.965      0.000  significant          12
+  59  sonnet37v1 (with_execution) vs gpt_4o (without_execution)      0.965      0.000  significant          12
+  60  sonnet37v1 (with_execution) vs glm_4_5v (without_execution)      0.965      0.000  significant          12
+  61  sonnet35v2 (with_execution) vs glm_4_5v (with_execution)      0.965      0.000  significant          12
+  62  gpt_4o_mini (without_execution) vs glm_4_5v (without_execution)      0.965      0.000  significant          12
+  63  gpt_4o_mini (with_execution) vs glm_4_5v (with_execution)      0.965      0.000  significant          12
+  64  gpt_4o (without_execution) vs glm_4_5v (without_execution)      0.965      0.000  significant          12
+  65  gpt_4o (without_execution) vs gpt_4o (with_execution)      0.965      0.000  significant          12
+  66  glm_4_5v (without_execution) vs gpt_4o (with_execution)      0.965      0.000  significant          12
+  67  gpt_4_1 (without_execution) vs gpt_4o (with_execution)      0.958      0.000  significant          12
+  68  OpenGVLab_InternVL3_78B (without_execution) vs sonnet37v1 (with_execution)      0.958      0.000  significant          12
+  69  OpenGVLab_InternVL3_78B (without_execution) vs qwen2_5_vl_32b (with_execution)      0.958      0.000  significant          12
+  70  OpenGVLab_InternVL3_78B (without_execution) vs qwen2_5_vl_72b (with_execution)      0.958      0.000  significant          12
+  71  OpenGVLab_InternVL3_78B (without_execution) vs gemma_3_27b (without_execution)      0.958      0.000  significant          12
+  72  OpenGVLab_InternVL3_78B (without_execution) vs gpt_4o (with_execution)      0.958      0.000  significant          12
+  73  sonnet37v1 (without_execution) vs qwen2_5_vl_32b (with_execution)      0.958      0.000  significant          12
+  74  sonnet37v1 (without_execution) vs qwen2_5_vl_72b (with_execution)      0.958      0.000  significant          12
+  75  qwen2_5_vl_32b (without_execution) vs sonnet35v2 (with_execution)      0.958      0.000  significant          12
+  76  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs sonnet37v1 (with_execution)      0.958      0.000  significant          12
+  77  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs glm_4_5v (with_execution)      0.958      0.000  significant          12
+  78  qwen2_5_vl_72b (without_execution) vs gemma_3_27b (without_execution)      0.958      0.000  significant          12
+  79  qwen2_5_vl_72b (without_execution) vs glm_4_5v (without_execution)      0.958      0.000  significant          12
+  80  sonnet35v2 (without_execution) vs sonnet35v2 (with_execution)      0.958      0.000  significant          12
+  81  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs sonnet35v2 (with_execution)      0.958      0.000  significant          12
+  82  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.958      0.000  significant          12
+  83  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs gpt_4o (with_execution)      0.958      0.000  significant          12
+  84  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs sonnet4 (without_execution)      0.958      0.000  significant          12
+  85  Human Votes vs glm_4_5v (with_execution)                0.951      0.000  significant          12
+  86  gpt_4_1 (with_execution) vs sonnet4 (without_execution)      0.951      0.000  significant          12
+  87  OpenGVLab_InternVL3_38B (without_execution) vs sonnet35v2 (without_execution)      0.951      0.000  significant          12
+  88  gpt_4_1 (without_execution) vs gpt_4_1_mini (with_execution)      0.951      0.000  significant          12
+  89  gpt_4_1 (without_execution) vs sonnet4 (with_execution)      0.951      0.000  significant          12
+  90  sonnet37v1 (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.951      0.000  significant          12
+  91  sonnet37v1 (without_execution) vs gpt_4o (without_execution)      0.951      0.000  significant          12
+  92  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs sonnet4 (without_execution)      0.951      0.000  significant          12
+  93  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs qwen2_5_vl_32b (with_execution)      0.951      0.000  significant          12
+  94  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs qwen2_5_vl_72b (with_execution)      0.951      0.000  significant          12
+  95  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.951      0.000  significant          12
+  96  sonnet37v1 (with_execution) vs sonnet4 (without_execution)      0.951      0.000  significant          12
+  97  qwen2_5_vl_32b (with_execution) vs gpt_4o (without_execution)      0.951      0.000  significant          12
+  98  qwen2_5_vl_72b (with_execution) vs gpt_4o (without_execution)      0.951      0.000  significant          12
+  99  sonnet35v2 (without_execution) vs glm_4_5v (with_execution)      0.951      0.000  significant          12
+ 100  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs glm_4_5v (without_execution)      0.951      0.000  significant          12
+ 101  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs glm_4_5v (with_execution)      0.951      0.000  significant          12
+ 102  sonnet35v2 (with_execution) vs sonnet4 (without_execution)      0.951      0.000  significant          12
+ 103  sonnet4 (without_execution) vs gpt_4o (with_execution)      0.951      0.000  significant          12
+ 104  gemma_3_27b (without_execution) vs gpt_4o_mini (without_execution)      0.951      0.000  significant          12
+ 105  Human Votes vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.944      0.000  significant          12
+ 106  Human Votes vs sonnet35v2 (with_execution)              0.944      0.000  significant          12
+ 107  Human Votes vs gpt_4o (with_execution)                  0.944      0.000  significant          12
+ 108  gpt_4_1 (with_execution) vs gpt_4_1 (without_execution)      0.944      0.000  significant          12
+ 109  OpenGVLab_InternVL3_38B (with_execution) vs sonnet4 (without_execution)      0.944      0.000  significant          12
+ 110  OpenGVLab_InternVL3_38B (without_execution) vs qwen2_5_vl_32b (without_execution)      0.944      0.000  significant          12
+ 111  OpenGVLab_InternVL3_38B (without_execution) vs sonnet37v1 (with_execution)      0.944      0.000  significant          12
+ 112  OpenGVLab_InternVL3_38B (without_execution) vs gpt_4o_mini (without_execution)      0.944      0.000  significant          12
+ 113  OpenGVLab_InternVL3_38B (without_execution) vs gpt_4o (with_execution)      0.944      0.000  significant          12
+ 114  gpt_4_1 (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.944      0.000  significant          12
+ 115  gpt_4_1 (without_execution) vs sonnet37v1 (with_execution)      0.944      0.000  significant          12
+ 116  gpt_4_1 (without_execution) vs sonnet35v2 (with_execution)      0.944      0.000  significant          12
+ 117  gpt_4_1 (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.944      0.000  significant          12
+ 118  OpenGVLab_InternVL3_78B (without_execution) vs sonnet37v1 (without_execution)      0.944      0.000  significant          12
+ 119  OpenGVLab_InternVL3_78B (without_execution) vs gpt_4o_mini (with_execution)      0.944      0.000  significant          12
+ 120  gpt_4_1_mini (with_execution) vs sonnet4 (without_execution)      0.944      0.000  significant          12
+ 121  sonnet37v1 (without_execution) vs glm_4_5v (without_execution)      0.944      0.000  significant          12
+ 122  qwen2_5_vl_32b (without_execution) vs qwen2_5_vl_32b (with_execution)      0.944      0.000  significant          12
+ 123  qwen2_5_vl_32b (without_execution) vs qwen2_5_vl_72b (with_execution)      0.944      0.000  significant          12
+ 124  qwen2_5_vl_32b (without_execution) vs gpt_4o_mini (with_execution)      0.944      0.000  significant          12
+ 125  qwen2_5_vl_32b (without_execution) vs gpt_4o (with_execution)      0.944      0.000  significant          12
+ 126  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs gpt_4o (with_execution)      0.944      0.000  significant          12
+ 127  sonnet37v1 (with_execution) vs sonnet35v2 (without_execution)      0.944      0.000  significant          12
+ 128  qwen2_5_vl_32b (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.944      0.000  significant          12
+ 129  qwen2_5_vl_32b (with_execution) vs glm_4_5v (without_execution)      0.944      0.000  significant          12
+ 130  qwen2_5_vl_72b (without_execution) vs sonnet35v2 (with_execution)      0.944      0.000  significant          12
+ 131  qwen2_5_vl_72b (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.944      0.000  significant          12
+ 132  qwen2_5_vl_72b (with_execution) vs glm_4_5v (without_execution)      0.944      0.000  significant          12
+ 133  sonnet35v2 (without_execution) vs gemma_3_27b (without_execution)      0.944      0.000  significant          12
+ 134  sonnet35v2 (without_execution) vs gpt_4o (with_execution)      0.944      0.000  significant          12
+ 135  sonnet35v2 (with_execution) vs gemma_3_27b (with_execution)      0.944      0.000  significant          12
+ 136  sonnet35v2 (with_execution) vs gpt_4o_mini (with_execution)      0.944      0.000  significant          12
+ 137  sonnet4 (without_execution) vs sonnet4 (with_execution)      0.944      0.000  significant          12
+ 138  gpt_4o_mini (without_execution) vs gpt_4o_mini (with_execution)      0.944      0.000  significant          12
+ 139  gpt_4o_mini (with_execution) vs gpt_4o (with_execution)      0.944      0.000  significant          12
+ 140  gpt_4o (without_execution) vs glm_4_5v (with_execution)      0.944      0.000  significant          12
+ 141  glm_4_5v (without_execution) vs glm_4_5v (with_execution)      0.944      0.000  significant          12
+ 142  Human Votes vs OpenGVLab_InternVL3_38B (without_execution)      0.937      0.000  significant          12
+ 143  Human Votes vs sonnet37v1 (with_execution)              0.937      0.000  significant          12
+ 144  OpenGVLab_InternVL3_38B (with_execution) vs sonnet35v2 (with_execution)      0.937      0.000  significant          12
+ 145  OpenGVLab_InternVL3_38B (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.937      0.000  significant          12
+ 146  OpenGVLab_InternVL3_38B (without_execution) vs qwen2_5_vl_72b (without_execution)      0.937      0.000  significant          12
+ 147  gpt_4_1 (without_execution) vs gpt_4_1_mini (without_execution)      0.937      0.000  significant          12
+ 148  OpenGVLab_InternVL3_78B (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.937      0.000  significant          12
+ 149  OpenGVLab_InternVL3_78B (without_execution) vs gemma_3_27b (with_execution)      0.937      0.000  significant          12
+ 150  OpenGVLab_InternVL3_78B (without_execution) vs glm_4_5v (with_execution)      0.937      0.000  significant          12
+ 151  sonnet37v1 (without_execution) vs sonnet4 (without_execution)      0.937      0.000  significant          12
+ 152  qwen2_5_vl_32b (without_execution) vs gpt_4o (without_execution)      0.937      0.000  significant          12
+ 153  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.937      0.000  significant          12
+ 154  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs glm_4_5v (without_execution)      0.937      0.000  significant          12
+ 155  sonnet37v1 (with_execution) vs qwen2_5_vl_72b (without_execution)      0.937      0.000  significant          12
+ 156  sonnet37v1 (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.937      0.000  significant          12
+ 157  sonnet37v1 (with_execution) vs gpt_4o_mini (with_execution)      0.937      0.000  significant          12
+ 158  sonnet35v2 (without_execution) vs gpt_4o (without_execution)      0.937      0.000  significant          12
+ 159  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs gpt_4o (without_execution)      0.937      0.000  significant          12
+ 160  sonnet35v2 (with_execution) vs gpt_4o_mini (without_execution)      0.937      0.000  significant          12
+ 161  gemma_3_27b (with_execution) vs gemma_3_27b (without_execution)      0.937      0.000  significant          12
+ 162  gemma_3_27b (with_execution) vs gpt_4o (with_execution)      0.937      0.000  significant          12
+ 163  Human Votes vs OpenGVLab_InternVL3_78B (without_execution)      0.930      0.000  significant          12
+ 164  Human Votes vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.930      0.000  significant          12
+ 165  OpenGVLab_InternVL3_38B (with_execution) vs gpt_4_1 (without_execution)      0.930      0.000  significant          12
+ 166  OpenGVLab_InternVL3_38B (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.930      0.000  significant          12
+ 167  gpt_4_1 (without_execution) vs sonnet37v1 (without_execution)      0.930      0.000  significant          12
+ 168  OpenGVLab_InternVL3_78B (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.930      0.000  significant          12
+ 169  sonnet37v1 (without_execution) vs qwen2_5_vl_72b (without_execution)      0.930      0.000  significant          12
+ 170  sonnet37v1 (without_execution) vs sonnet35v2 (without_execution)      0.930      0.000  significant          12
+ 171  qwen2_5_vl_32b (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.930      0.000  significant          12
+ 172  qwen2_5_vl_32b (without_execution) vs sonnet37v1 (with_execution)      0.930      0.000  significant          12
+ 173  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs sonnet4 (without_execution)      0.930      0.000  significant          12
+ 174  qwen2_5_vl_32b (with_execution) vs qwen2_5_vl_72b (without_execution)      0.930      0.000  significant          12
+ 175  qwen2_5_vl_32b (with_execution) vs sonnet35v2 (without_execution)      0.930      0.000  significant          12
+ 176  qwen2_5_vl_32b (with_execution) vs gemma_3_27b (with_execution)      0.930      0.000  significant          12
+ 177  qwen2_5_vl_72b (without_execution) vs qwen2_5_vl_72b (with_execution)      0.930      0.000  significant          12
+ 178  qwen2_5_vl_72b (without_execution) vs gpt_4o_mini (with_execution)      0.930      0.000  significant          12
+ 179  qwen2_5_vl_72b (without_execution) vs glm_4_5v (with_execution)      0.930      0.000  significant          12
+ 180  qwen2_5_vl_72b (with_execution) vs sonnet35v2 (without_execution)      0.930      0.000  significant          12
+ 181  qwen2_5_vl_72b (with_execution) vs gemma_3_27b (with_execution)      0.930      0.000  significant          12
+ 182  sonnet35v2 (without_execution) vs gpt_4o_mini (with_execution)      0.930      0.000  significant          12
+ 183  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs gpt_4o_mini (with_execution)      0.930      0.000  significant          12
+ 184  sonnet4 (without_execution) vs gpt_4o (without_execution)      0.930      0.000  significant          12
+ 185  sonnet4 (without_execution) vs glm_4_5v (without_execution)      0.930      0.000  significant          12
+ 186  gemma_3_27b (without_execution) vs glm_4_5v (without_execution)      0.930      0.000  significant          12
+ 187  OpenGVLab_InternVL3_38B (with_execution) vs sonnet37v1 (with_execution)      0.923      0.000  significant          12
+ 188  OpenGVLab_InternVL3_38B (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.923      0.000  significant          12
+ 189  OpenGVLab_InternVL3_38B (without_execution) vs sonnet37v1 (without_execution)      0.923      0.000  significant          12
+ 190  OpenGVLab_InternVL3_38B (without_execution) vs qwen2_5_vl_32b (with_execution)      0.923      0.000  significant          12
+ 191  OpenGVLab_InternVL3_38B (without_execution) vs qwen2_5_vl_72b (with_execution)      0.923      0.000  significant          12
+ 192  OpenGVLab_InternVL3_38B (without_execution) vs glm_4_5v (with_execution)      0.923      0.000  significant          12
+ 193  gpt_4_1 (without_execution) vs gpt_4o (without_execution)      0.923      0.000  significant          12
+ 194  gpt_4_1 (without_execution) vs glm_4_5v (without_execution)      0.923      0.000  significant          12
+ 195  gpt_4_1_mini (without_execution) vs sonnet4 (without_execution)      0.923      0.000  significant          12
+ 196  qwen2_5_vl_32b (without_execution) vs gemma_3_27b (with_execution)      0.923      0.000  significant          12
+ 197  qwen2_5_vl_32b (without_execution) vs glm_4_5v (with_execution)      0.923      0.000  significant          12
+ 198  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.923      0.000  significant          12
+ 199  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs gemma_3_27b (with_execution)      0.923      0.000  significant          12
+ 200  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs sonnet35v2 (without_execution)      0.923      0.000  significant          12
+ 201  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs gpt_4o_mini (with_execution)      0.923      0.000  significant          12
+ 202  sonnet37v1 (with_execution) vs gemma_3_27b (with_execution)      0.923      0.000  significant          12
+ 203  qwen2_5_vl_32b (with_execution) vs gpt_4o_mini (without_execution)      0.923      0.000  significant          12
+ 204  qwen2_5_vl_72b (without_execution) vs gpt_4o (without_execution)      0.923      0.000  significant          12
+ 205  qwen2_5_vl_72b (without_execution) vs gpt_4o (with_execution)      0.923      0.000  significant          12
+ 206  qwen2_5_vl_72b (with_execution) vs gpt_4o_mini (without_execution)      0.923      0.000  significant          12
+ 207  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs sonnet4 (without_execution)      0.923      0.000  significant          12
+ 208  sonnet35v2 (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.923      0.000  significant          12
+ 209  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs gpt_4o (with_execution)      0.923      0.000  significant          12
+ 210  sonnet4 (without_execution) vs glm_4_5v (with_execution)      0.923      0.000  significant          12
+ 211  gemma_3_27b (with_execution) vs glm_4_5v (without_execution)      0.923      0.000  significant          12
+ 212  gpt_4o_mini (without_execution) vs glm_4_5v (with_execution)      0.923      0.000  significant          12
+ 213  gpt_4o_mini (with_execution) vs gpt_4o (without_execution)      0.923      0.000  significant          12
+ 214  gpt_4o_mini (with_execution) vs glm_4_5v (without_execution)      0.923      0.000  significant          12
+ 215  Human Votes vs sonnet37v1 (without_execution)           0.916      0.000  significant          12
+ 216  Human Votes vs qwen2_5_vl_32b (without_execution)       0.916      0.000  significant          12
+ 217  Human Votes vs glm_4_5v (without_execution)             0.916      0.000  significant          12
+ 218  OpenGVLab_InternVL3_38B (with_execution) vs glm_4_5v (without_execution)      0.916      0.000  significant          12
+ 219  OpenGVLab_InternVL3_38B (with_execution) vs gpt_4o (with_execution)      0.916      0.000  significant          12
+ 220  gpt_4_1 (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.916      0.000  significant          12
+ 221  gpt_4_1 (without_execution) vs gemma_3_27b (with_execution)      0.916      0.000  significant          12
+ 222  gpt_4_1 (without_execution) vs glm_4_5v (with_execution)      0.916      0.000  significant          12
+ 223  gpt_4_1_mini (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.916      0.000  significant          12
+ 224  sonnet37v1 (without_execution) vs qwen2_5_vl_32b (without_execution)      0.916      0.000  significant          12
+ 225  sonnet37v1 (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.916      0.000  significant          12
+ 226  sonnet37v1 (without_execution) vs gpt_4o_mini (with_execution)      0.916      0.000  significant          12
+ 227  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs sonnet37v1 (with_execution)      0.916      0.000  significant          12
+ 228  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs sonnet35v2 (with_execution)      0.916      0.000  significant          12
+ 229  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs sonnet4 (with_execution)      0.916      0.000  significant          12
+ 230  sonnet37v1 (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.916      0.000  significant          12
+ 231  sonnet35v2 (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.916      0.000  significant          12
+ 232  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs gpt_4o_mini (without_execution)      0.916      0.000  significant          12
+ 233  sonnet35v2 (with_execution) vs gemma_3_27b (without_execution)      0.916      0.000  significant          12
+ 234  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs glm_4_5v (without_execution)      0.916      0.000  significant          12
+ 235  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs glm_4_5v (with_execution)      0.916      0.000  significant          12
+ 236  gpt_4o_mini (without_execution) vs gpt_4o (without_execution)      0.916      0.000  significant          12
+ 237  gpt_4o_mini (without_execution) vs gpt_4o (with_execution)      0.916      0.000  significant          12
+ 238  Human Votes vs gpt_4o_mini (without_execution)          0.909      0.000  significant          12
+ 239  gpt_4_1 (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.909      0.000  significant          12
+ 240  OpenGVLab_InternVL3_38B (with_execution) vs OpenGVLab_InternVL3_78B (without_execution)      0.909      0.000  significant          12
+ 241  OpenGVLab_InternVL3_38B (with_execution) vs sonnet37v1 (without_execution)      0.909      0.000  significant          12
+ 242  OpenGVLab_InternVL3_38B (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.909      0.000  significant          12
+ 243  OpenGVLab_InternVL3_38B (with_execution) vs gpt_4o (without_execution)      0.909      0.000  significant          12
+ 244  OpenGVLab_InternVL3_38B (without_execution) vs sonnet4 (without_execution)      0.909      0.000  significant          12
+ 245  sonnet37v1 (without_execution) vs gemma_3_27b (with_execution)      0.909      0.000  significant          12
+ 246  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs glm_4_5v (without_execution)      0.909      0.000  significant          12
+ 247  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs glm_4_5v (with_execution)      0.909      0.000  significant          12
+ 248  sonnet37v1 (with_execution) vs gpt_4o_mini (without_execution)      0.909      0.000  significant          12
+ 249  sonnet4 (without_execution) vs gemma_3_27b (with_execution)      0.909      0.000  significant          12
+ 250  gemma_3_27b (without_execution) vs gpt_4o_mini (with_execution)      0.909      0.000  significant          12
+ 251  Human Votes vs sonnet35v2 (without_execution)           0.902      0.000  significant          12
+ 252  gpt_4_1 (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.902      0.000  significant          12
+ 253  OpenGVLab_InternVL3_38B (without_execution) vs gpt_4_1 (without_execution)      0.902      0.000  significant          12
+ 254  OpenGVLab_InternVL3_38B (without_execution) vs gpt_4o_mini (with_execution)      0.902      0.000  significant          12
+ 255  OpenGVLab_InternVL3_78B (without_execution) vs sonnet4 (without_execution)      0.902      0.000  significant          12
+ 256  qwen2_5_vl_32b (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.902      0.000  significant          12
+ 257  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs gemma_3_27b (with_execution)      0.902      0.000  significant          12
+ 258  qwen2_5_vl_32b (with_execution) vs gemma_3_27b (without_execution)      0.902      0.000  significant          12
+ 259  qwen2_5_vl_72b (with_execution) vs gemma_3_27b (without_execution)      0.902      0.000  significant          12
+ 260  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs gemma_3_27b (with_execution)      0.902      0.000  significant          12
+ 261  gemma_3_27b (with_execution) vs gpt_4o_mini (with_execution)      0.902      0.000  significant          12
+ 262  Human Votes vs qwen2_5_vl_72b (without_execution)       0.895      0.000  significant          12
+ 263  OpenGVLab_InternVL3_38B (with_execution) vs gemma_3_27b (with_execution)      0.895      0.000  significant          12
+ 264  gpt_4_1 (without_execution) vs OpenGVLab_InternVL3_78B (without_execution)      0.895      0.000  significant          12
+ 265  gpt_4_1_mini (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.895      0.000  significant          12
+ 266  sonnet37v1 (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.895      0.000  significant          12
+ 267  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs qwen2_5_vl_72b (without_execution)      0.895      0.000  significant          12
+ 268  qwen2_5_vl_32b (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.895      0.000  significant          12
+ 269  qwen2_5_vl_32b (with_execution) vs sonnet4 (without_execution)      0.895      0.000  significant          12
+ 270  qwen2_5_vl_72b (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.895      0.000  significant          12
+ 271  qwen2_5_vl_72b (with_execution) vs sonnet4 (without_execution)      0.895      0.000  significant          12
+ 272  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs gemma_3_27b (with_execution)      0.895      0.000  significant          12
+ 273  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs sonnet4 (with_execution)      0.895      0.000  significant          12
+ 274  gemma_3_27b (with_execution) vs glm_4_5v (with_execution)      0.895      0.000  significant          12
+ 275  gemma_3_27b (without_execution) vs gpt_4o (with_execution)      0.895      0.000  significant          12
+ 276  OpenGVLab_InternVL3_38B (with_execution) vs OpenGVLab_InternVL3_38B (without_execution)      0.888      0.000  significant          12
+ 277  OpenGVLab_InternVL3_38B (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.888      0.000  significant          12
+ 278  OpenGVLab_InternVL3_38B (with_execution) vs glm_4_5v (with_execution)      0.888      0.000  significant          12
+ 279  gpt_4_1 (without_execution) vs qwen2_5_vl_32b (with_execution)      0.888      0.000  significant          12
+ 280  gpt_4_1 (without_execution) vs qwen2_5_vl_72b (with_execution)      0.888      0.000  significant          12
+ 281  gpt_4_1_mini (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.888      0.000  significant          12
+ 282  sonnet37v1 (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.888      0.000  significant          12
+ 283  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs qwen2_5_vl_32b (with_execution)      0.888      0.000  significant          12
+ 284  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs qwen2_5_vl_72b (with_execution)      0.888      0.000  significant          12
+ 285  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.888      0.000  significant          12
+ 286  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs gpt_4o_mini (without_execution)      0.888      0.000  significant          12
+ 287  sonnet35v2 (without_execution) vs sonnet4 (without_execution)      0.888      0.000  significant          12
+ 288  OpenGVLab_InternVL3_38B (with_execution) vs qwen2_5_vl_32b (with_execution)      0.881      0.000  significant          12
+ 289  OpenGVLab_InternVL3_38B (with_execution) vs qwen2_5_vl_72b (with_execution)      0.881      0.000  significant          12
+ 290  OpenGVLab_InternVL3_38B (with_execution) vs sonnet35v2 (without_execution)      0.881      0.000  significant          12
+ 291  OpenGVLab_InternVL3_38B (without_execution) vs gemma_3_27b (without_execution)      0.881      0.000  significant          12
+ 292  gpt_4_1 (without_execution) vs sonnet35v2 (without_execution)      0.881      0.000  significant          12
+ 293  sonnet37v1 (without_execution) vs gpt_4o_mini (without_execution)      0.881      0.000  significant          12
+ 294  sonnet37v1 (with_execution) vs gemma_3_27b (without_execution)      0.881      0.000  significant          12
+ 295  qwen2_5_vl_72b (without_execution) vs gemma_3_27b (with_execution)      0.881      0.000  significant          12
+ 296  sonnet35v2 (without_execution) vs gemma_3_27b (with_execution)      0.881      0.000  significant          12
+ 297  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs gpt_4o (without_execution)      0.881      0.000  significant          12
+ 298  gemma_3_27b (with_execution) vs gpt_4o (without_execution)      0.881      0.000  significant          12
+ 299  Human Votes vs OpenGVLab_InternVL3_38B (with_execution)      0.874      0.000  significant          12
+ 300  OpenGVLab_InternVL3_38B (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.874      0.000  significant          12
+ 301  OpenGVLab_InternVL3_38B (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.874      0.000  significant          12
+ 302  OpenGVLab_InternVL3_78B (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.874      0.000  significant          12
+ 303  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs gpt_4o (without_execution)      0.874      0.000  significant          12
+ 304  qwen2_5_vl_72b (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.874      0.000  significant          12
+ 305  gemma_3_27b (with_execution) vs gpt_4o_mini (without_execution)      0.874      0.000  significant          12
+ 306  gemma_3_27b (without_execution) vs glm_4_5v (with_execution)      0.874      0.000  significant          12
+ 307  Human Votes vs sonnet4 (without_execution)              0.867      0.000  significant          12
+ 308  OpenGVLab_InternVL3_38B (with_execution) vs gpt_4o_mini (without_execution)      0.867      0.000  significant          12
+ 309  OpenGVLab_InternVL3_38B (with_execution) vs gpt_4o_mini (with_execution)      0.867      0.000  significant          12
+ 310  OpenGVLab_InternVL3_38B (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.867      0.000  significant          12
+ 311  OpenGVLab_InternVL3_78B (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.867      0.000  significant          12
+ 312  gpt_4_1_mini (with_execution) vs gpt_4o (with_execution)      0.867      0.000  significant          12
+ 313  sonnet37v1 (without_execution) vs gemma_3_27b (without_execution)      0.867      0.000  significant          12
+ 314  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs gemma_3_27b (without_execution)      0.867      0.000  significant          12
+ 315  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs gpt_4o_mini (with_execution)      0.867      0.000  significant          12
+ 316  gemma_3_27b (without_execution) vs gpt_4o (without_execution)      0.867      0.000  significant          12
+ 317  sonnet4 (with_execution) vs gpt_4o (with_execution)      0.867      0.000  significant          12
+ 318  Human Votes vs gpt_4_1 (without_execution)              0.860      0.000  significant          12
+ 319  Human Votes vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.860      0.000  significant          12
+ 320  Human Votes vs gemma_3_27b (with_execution)             0.860      0.000  significant          12
+ 321  gpt_4_1 (with_execution) vs OpenGVLab_InternVL3_38B (with_execution)      0.860      0.000  significant          12
+ 322  gpt_4_1 (with_execution) vs sonnet37v1 (with_execution)      0.860      0.000  significant          12
+ 323  gpt_4_1 (with_execution) vs gpt_4o (with_execution)      0.860      0.000  significant          12
+ 324  OpenGVLab_InternVL3_38B (with_execution) vs qwen2_5_vl_32b (without_execution)      0.860      0.000  significant          12
+ 325  OpenGVLab_InternVL3_38B (without_execution) vs gemma_3_27b (with_execution)      0.860      0.000  significant          12
+ 326  gpt_4_1 (without_execution) vs qwen2_5_vl_32b (without_execution)      0.860      0.000  significant          12
+ 327  sonnet35v2 (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.860      0.000  significant          12
+ 328  OpenGVLab_InternVL3_38B (with_execution) vs qwen2_5_vl_72b (without_execution)      0.853      0.000  significant          12
+ 329  gpt_4_1_mini (without_execution) vs gpt_4o (with_execution)      0.853      0.000  significant          12
+ 330  gpt_4_1_mini (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.853      0.000  significant          12
+ 331  gpt_4_1_mini (with_execution) vs sonnet37v1 (with_execution)      0.853      0.000  significant          12
+ 332  qwen2_5_vl_32b (without_execution) vs sonnet4 (without_execution)      0.853      0.000  significant          12
+ 333  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs sonnet35v2 (without_execution)      0.853      0.000  significant          12
+ 334  XiaomiMiMo_MiMo_VL_7B_RL (without_execution) vs sonnet4 (with_execution)      0.853      0.000  significant          12
+ 335  sonnet37v1 (with_execution) vs sonnet4 (with_execution)      0.853      0.000  significant          12
+ 336  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs gemma_3_27b (without_execution)      0.853      0.000  significant          12
+ 337  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs gpt_4o_mini (without_execution)      0.853      0.000  significant          12
+ 338  Human Votes vs gemma_3_27b (without_execution)          0.846      0.001  significant          12
+ 339  gpt_4_1 (with_execution) vs sonnet37v1 (without_execution)      0.846      0.001  significant          12
+ 340  gpt_4_1 (with_execution) vs glm_4_5v (with_execution)      0.846      0.001  significant          12
+ 341  OpenGVLab_InternVL3_38B (with_execution) vs gpt_4_1_mini (with_execution)      0.846      0.001  significant          12
+ 342  OpenGVLab_InternVL3_38B (with_execution) vs sonnet4 (with_execution)      0.846      0.001  significant          12
+ 343  gpt_4_1_mini (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.846      0.001  significant          12
+ 344  gpt_4_1_mini (without_execution) vs sonnet37v1 (with_execution)      0.846      0.001  significant          12
+ 345  gpt_4_1_mini (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.846      0.001  significant          12
+ 346  gpt_4_1_mini (with_execution) vs gemma_3_27b (with_execution)      0.846      0.001  significant          12
+ 347  qwen2_5_vl_32b (without_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.846      0.001  significant          12
+ 348  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs gpt_4o_mini (with_execution)      0.846      0.001  significant          12
+ 349  qwen2_5_vl_72b (without_execution) vs sonnet4 (without_execution)      0.846      0.001  significant          12
+ 350  sonnet4 (without_execution) vs gpt_4o_mini (with_execution)      0.846      0.001  significant          12
+ 351  gemma_3_27b (with_execution) vs sonnet4 (with_execution)      0.846      0.001  significant          12
+ 352  Human Votes vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.839      0.001  significant          12
+ 353  gpt_4_1 (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.839      0.001  significant          12
+ 354  gpt_4_1 (with_execution) vs sonnet35v2 (with_execution)      0.839      0.001  significant          12
+ 355  gpt_4_1 (with_execution) vs gemma_3_27b (with_execution)      0.839      0.001  significant          12
+ 356  gpt_4_1 (without_execution) vs qwen2_5_vl_72b (without_execution)      0.839      0.001  significant          12
+ 357  gpt_4_1 (without_execution) vs gpt_4o_mini (with_execution)      0.839      0.001  significant          12
+ 358  gpt_4_1_mini (without_execution) vs sonnet37v1 (without_execution)      0.839      0.001  significant          12
+ 359  gpt_4_1_mini (with_execution) vs sonnet37v1 (without_execution)      0.839      0.001  significant          12
+ 360  gpt_4_1_mini (with_execution) vs glm_4_5v (with_execution)      0.839      0.001  significant          12
+ 361  sonnet37v1 (without_execution) vs sonnet4 (with_execution)      0.839      0.001  significant          12
+ 362  sonnet4 (without_execution) vs gpt_4o_mini (without_execution)      0.839      0.001  significant          12
+ 363  sonnet4 (with_execution) vs glm_4_5v (with_execution)      0.839      0.001  significant          12
+ 364  OpenGVLab_InternVL3_38B (with_execution) vs gemma_3_27b (without_execution)      0.832      0.001  significant          12
+ 365  gpt_4_1 (without_execution) vs gpt_4o_mini (without_execution)      0.832      0.001  significant          12
+ 366  gpt_4_1_mini (with_execution) vs sonnet35v2 (with_execution)      0.832      0.001  significant          12
+ 367  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs gpt_4o_mini (without_execution)      0.832      0.001  significant          12
+ 368  sonnet35v2 (with_execution) vs sonnet4 (with_execution)      0.832      0.001  significant          12
+ 369  gpt_4_1 (without_execution) vs gemma_3_27b (without_execution)      0.825      0.001  significant          12
+ 370  qwen2_5_vl_32b (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.825      0.001  significant          12
+ 371  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs gemma_3_27b (without_execution)      0.825      0.001  significant          12
+ 372  gpt_4_1 (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.818      0.001  significant          12
+ 373  gpt_4_1 (with_execution) vs gpt_4o (without_execution)      0.818      0.001  significant          12
+ 374  OpenGVLab_InternVL3_38B (with_execution) vs gpt_4_1_mini (without_execution)      0.818      0.001  significant          12
+ 375  gpt_4_1_mini (without_execution) vs glm_4_5v (with_execution)      0.818      0.001  significant          12
+ 376  sonnet4 (without_execution) vs gemma_3_27b (without_execution)      0.818      0.001  significant          12
+ 377  gpt_4_1 (with_execution) vs qwen2_5_vl_32b (with_execution)      0.811      0.001  significant          12
+ 378  gpt_4_1 (with_execution) vs qwen2_5_vl_72b (with_execution)      0.811      0.001  significant          12
+ 379  gpt_4_1_mini (without_execution) vs sonnet35v2 (with_execution)      0.811      0.001  significant          12
+ 380  gpt_4_1_mini (without_execution) vs gemma_3_27b (with_execution)      0.811      0.001  significant          12
+ 381  gpt_4_1_mini (without_execution) vs gpt_4o (without_execution)      0.811      0.001  significant          12
+ 382  gpt_4_1_mini (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.811      0.001  significant          12
+ 383  gpt_4_1_mini (with_execution) vs gpt_4o (without_execution)      0.811      0.001  significant          12
+ 384  XiaomiMiMo_MiMo_VL_7B_RL (with_execution) vs qwen2_5_vl_72b (without_execution)      0.811      0.001  significant          12
+ 385  qwen2_5_vl_72b (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.811      0.001  significant          12
+ 386  moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution) vs sonnet4 (with_execution)      0.811      0.001  significant          12
+ 387  sonnet4 (with_execution) vs gpt_4o (without_execution)      0.811      0.001  significant          12
+ 388  gpt_4_1_mini (with_execution) vs qwen2_5_vl_32b (with_execution)      0.804      0.002  significant          12
+ 389  gpt_4_1_mini (with_execution) vs qwen2_5_vl_72b (with_execution)      0.804      0.002  significant          12
+ 390  qwen2_5_vl_32b (with_execution) vs sonnet4 (with_execution)      0.804      0.002  significant          12
+ 391  qwen2_5_vl_72b (with_execution) vs sonnet4 (with_execution)      0.804      0.002  significant          12
+ 392  moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution) vs gemma_3_27b (without_execution)      0.804      0.002  significant          12
+ 393  gpt_4_1 (with_execution) vs glm_4_5v (without_execution)      0.790      0.002  significant          12
+ 394  Human Votes vs gpt_4_1 (with_execution)                 0.783      0.003  significant          12
+ 395  gpt_4_1_mini (without_execution) vs qwen2_5_vl_32b (with_execution)      0.783      0.003  significant          12
+ 396  gpt_4_1_mini (without_execution) vs qwen2_5_vl_72b (with_execution)      0.783      0.003  significant          12
+ 397  gpt_4_1_mini (with_execution) vs glm_4_5v (without_execution)      0.783      0.003  significant          12
+ 398  sonnet4 (with_execution) vs glm_4_5v (without_execution)      0.783      0.003  significant          12
+ 399  Human Votes vs gpt_4_1_mini (with_execution)            0.776      0.003  significant          12
+ 400  Human Votes vs sonnet4 (with_execution)                 0.776      0.003  significant          12
+ 401  Human Votes vs gpt_4_1_mini (without_execution)         0.769      0.003  significant          12
+ 402  gpt_4_1 (with_execution) vs OpenGVLab_InternVL3_38B (without_execution)      0.769      0.003  significant          12
+ 403  gpt_4_1_mini (without_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.769      0.003  significant          12
+ 404  gpt_4_1 (with_execution) vs OpenGVLab_InternVL3_78B (without_execution)      0.762      0.004  significant          12
+ 405  OpenGVLab_InternVL3_38B (without_execution) vs gpt_4_1_mini (without_execution)      0.762      0.004  significant          12
+ 406  OpenGVLab_InternVL3_38B (without_execution) vs gpt_4_1_mini (with_execution)      0.762      0.004  significant          12
+ 407  OpenGVLab_InternVL3_38B (without_execution) vs sonnet4 (with_execution)      0.762      0.004  significant          12
+ 408  gpt_4_1_mini (without_execution) vs glm_4_5v (without_execution)      0.762      0.004  significant          12
+ 409  gpt_4_1 (with_execution) vs gpt_4o_mini (with_execution)      0.755      0.005  significant          12
+ 410  OpenGVLab_InternVL3_78B (without_execution) vs gpt_4_1_mini (with_execution)      0.755      0.005  significant          12
+ 411  OpenGVLab_InternVL3_78B (without_execution) vs sonnet4 (with_execution)      0.755      0.005  significant          12
+ 412  gpt_4_1 (with_execution) vs sonnet35v2 (without_execution)      0.748      0.005  significant          12
+ 413  gpt_4_1_mini (with_execution) vs gpt_4o_mini (with_execution)      0.748      0.005  significant          12
+ 414  sonnet4 (with_execution) vs gpt_4o_mini (with_execution)      0.748      0.005  significant          12
+ 415  gpt_4_1_mini (with_execution) vs sonnet35v2 (without_execution)      0.741      0.006  significant          12
+ 416  sonnet35v2 (without_execution) vs sonnet4 (with_execution)      0.741      0.006  significant          12
+ 417  gpt_4_1_mini (without_execution) vs OpenGVLab_InternVL3_78B (without_execution)      0.734      0.007  significant          12
+ 418  gpt_4_1_mini (without_execution) vs sonnet35v2 (without_execution)      0.720      0.008  significant          12
+ 419  gpt_4_1_mini (without_execution) vs gpt_4o_mini (with_execution)      0.720      0.008  significant          12
+ 420  OpenGVLab_InternVL3_78B (with_execution) vs gemma_3_27b (with_execution)      0.713      0.009  significant          12
+ 421  gpt_4_1_mini (with_execution) vs qwen2_5_vl_32b (without_execution)      0.713      0.009  significant          12
+ 422  qwen2_5_vl_32b (without_execution) vs sonnet4 (with_execution)      0.713      0.009  significant          12
+ 423  gpt_4_1 (with_execution) vs qwen2_5_vl_32b (without_execution)      0.706      0.010  significant          12
+ 424  gpt_4_1 (with_execution) vs qwen2_5_vl_72b (without_execution)      0.699      0.011  significant          12
+ 425  gpt_4_1_mini (without_execution) vs qwen2_5_vl_32b (without_execution)      0.699      0.011  significant          12
+ 426  gpt_4_1_mini (with_execution) vs qwen2_5_vl_72b (without_execution)      0.692      0.013  significant          12
+ 427  gpt_4_1_mini (with_execution) vs gemma_3_27b (without_execution)      0.692      0.013  significant          12
+ 428  qwen2_5_vl_72b (without_execution) vs sonnet4 (with_execution)      0.692      0.013  significant          12
+ 429  gemma_3_27b (without_execution) vs sonnet4 (with_execution)      0.692      0.013  significant          12
+ 430  gpt_4_1 (with_execution) vs gemma_3_27b (without_execution)      0.685      0.014  significant          12
+ 431  gpt_4_1 (with_execution) vs gpt_4o_mini (without_execution)      0.685      0.014  significant          12
+ 432  gpt_4_1_mini (without_execution) vs qwen2_5_vl_72b (without_execution)      0.685      0.014  significant          12
+ 433  gpt_4_1_mini (with_execution) vs gpt_4o_mini (without_execution)      0.678      0.015  significant          12
+ 434  sonnet4 (with_execution) vs gpt_4o_mini (without_execution)      0.678      0.015  significant          12
+ 435  OpenGVLab_InternVL3_78B (with_execution) vs gemma_3_27b (without_execution)      0.664      0.018  significant          12
+ 436  gpt_4_1_mini (without_execution) vs gemma_3_27b (without_execution)      0.664      0.018  significant          12
+ 437  gpt_4_1_mini (without_execution) vs gpt_4o_mini (without_execution)      0.650      0.022  significant          12
+ 438  OpenGVLab_InternVL3_78B (with_execution) vs OpenGVLab_InternVL3_78B (without_execution)      0.643      0.024  significant          12
+ 439  OpenGVLab_InternVL3_78B (with_execution) vs qwen2_5_vl_32b (with_execution)      0.629      0.028  significant          12
+ 440  OpenGVLab_InternVL3_78B (with_execution) vs qwen2_5_vl_72b (with_execution)      0.629      0.028  significant          12
+ 441  gpt_4_1 (with_execution) vs OpenGVLab_InternVL3_78B (with_execution)      0.622      0.031  significant          12
+ 442  OpenGVLab_InternVL3_78B (with_execution) vs sonnet35v2 (with_execution)      0.615      0.033  significant          12
+ 443  OpenGVLab_InternVL3_78B (with_execution) vs qwen2_5_vl_32b (without_execution)      0.601      0.039  significant          12
+ 444  OpenGVLab_InternVL3_78B (with_execution) vs sonnet4 (without_execution)      0.601      0.039  significant          12
+ 445  OpenGVLab_InternVL3_78B (with_execution) vs gpt_4o_mini (with_execution)      0.601      0.039  significant          12
+ 446  OpenGVLab_InternVL3_38B (with_execution) vs OpenGVLab_InternVL3_78B (with_execution)      0.594      0.042  significant          12
+ 447  OpenGVLab_InternVL3_78B (with_execution) vs gpt_4o (without_execution)      0.594      0.042  significant          12
+ 448  Human Votes vs OpenGVLab_InternVL3_78B (with_execution)      0.587      0.045  significant          12
+ 449  OpenGVLab_InternVL3_78B (with_execution) vs gpt_4_1_mini (with_execution)      0.587      0.045  significant          12
+ 450  OpenGVLab_InternVL3_78B (with_execution) vs sonnet37v1 (without_execution)      0.587      0.045  significant          12
+ 451  OpenGVLab_InternVL3_78B (with_execution) vs sonnet4 (with_execution)      0.587      0.045  significant          12
+ 452  OpenGVLab_InternVL3_78B (with_execution) vs qwen2_5_vl_72b (without_execution)      0.580      0.048  significant          12
+ 453  OpenGVLab_InternVL3_78B (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)      0.580      0.048  significant          12
+ 454  OpenGVLab_InternVL3_78B (with_execution) vs sonnet37v1 (with_execution)      0.573      0.051  not significant      12
+ 455  OpenGVLab_InternVL3_78B (with_execution) vs glm_4_5v (without_execution)      0.573      0.051  not significant      12
+ 456  gpt_4_1 (without_execution) vs OpenGVLab_InternVL3_78B (with_execution)      0.566      0.055  not significant      12
+ 457  OpenGVLab_InternVL3_38B (without_execution) vs OpenGVLab_InternVL3_78B (with_execution)      0.552      0.063  not significant      12
+ 458  OpenGVLab_InternVL3_78B (with_execution) vs gpt_4_1_mini (without_execution)      0.552      0.063  not significant      12
+ 459  OpenGVLab_InternVL3_78B (with_execution) vs sonnet35v2 (without_execution)      0.545      0.067  not significant      12
+ 460  OpenGVLab_InternVL3_78B (with_execution) vs moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)      0.545      0.067  not significant      12
+ 461  OpenGVLab_InternVL3_78B (with_execution) vs gpt_4o (with_execution)      0.545      0.067  not significant      12
+ 462  OpenGVLab_InternVL3_78B (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (without_execution)      0.538      0.071  not significant      12
+ 463  OpenGVLab_InternVL3_78B (with_execution) vs gpt_4o_mini (without_execution)      0.538      0.071  not significant      12
+ 464  OpenGVLab_InternVL3_78B (with_execution) vs glm_4_5v (with_execution)      0.538      0.071  not significant      12
+ 465  OpenGVLab_InternVL3_78B (with_execution) vs XiaomiMiMo_MiMo_VL_7B_RL (with_execution)      0.531      0.075  not significant      12
+
+
+ELO Rankings:
+------------------------------
+
+Human Votes:
+   1. o3-mini-2025-01-31        Rating:  1159.4 [ 1118.7,  1171.3]
+   2. claude-3-5-haiku-20241022 Rating:  1147.0 [ 1118.1,  1172.8]
+   3. o1-mini-2024-09-12        Rating:  1113.2 [ 1082.4,  1137.4]
+   4. claude-3-5-sonnet-20241022 Rating:  1040.8 [ 1009.0,  1070.3]
+   5. gpt-4o-2024-11-20         Rating:  1031.7 [ 1019.7,  1073.5]
+   6. o1-2024-12-17             Rating:  1026.5 [  998.6,  1054.3]
+   7. gemini-2.0-pro-exp-02-05  Rating:  1025.1 [ 1010.7,  1065.7]
+   8. gemini-2.0-flash-001      Rating:   963.6 [  933.1,   987.7]
+   9. qwen2.5-coder-32b-instruct Rating:   914.8 [  884.4,   936.3]
+  10. qwen2.5-72b-instruct      Rating:   886.9 [  858.5,   913.4]
+  11. gpt-4o-mini-2024-07-18    Rating:   864.2 [  836.0,   890.3]
+  12. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   826.8 [  808.5,   861.1]
+
+gpt_4_1 (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1194.5 [ 1160.6,  1214.7]
+   2. o1-mini-2024-09-12        Rating:  1095.4 [ 1066.7,  1122.9]
+   3. gemini-2.0-pro-exp-02-05  Rating:  1064.9 [ 1039.3,  1094.5]
+   4. gpt-4o-2024-11-20         Rating:  1039.9 [  994.6,  1049.7]
+   5. o1-2024-12-17             Rating:  1036.2 [ 1010.3,  1068.4]
+   6. claude-3-5-sonnet-20241022 Rating:  1008.8 [  993.8,  1049.9]
+   7. gemini-2.0-flash-001      Rating:   998.5 [  961.0,  1014.1]
+   8. claude-3-5-haiku-20241022 Rating:   989.8 [  974.4,  1030.2]
+   9. qwen2.5-coder-32b-instruct Rating:   930.6 [  903.4,   957.3]
+  10. qwen2.5-72b-instruct      Rating:   897.8 [  876.0,   929.7]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   892.3 [  862.2,   917.8]
+  12. gpt-4o-mini-2024-07-18    Rating:   851.2 [  825.5,   883.2]
+
+OpenGVLab_InternVL3_38B (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1054.0 [ 1013.1,  1067.6]
+   2. claude-3-5-sonnet-20241022 Rating:  1034.2 [ 1010.5,  1062.6]
+   3. o1-mini-2024-09-12        Rating:  1029.3 [ 1005.6,  1060.1]
+   4. gemini-2.0-pro-exp-02-05  Rating:  1018.5 [  981.9,  1040.3]
+   5. gpt-4o-2024-11-20         Rating:  1016.5 [  986.9,  1041.7]
+   6. claude-3-5-haiku-20241022 Rating:  1003.0 [  981.9,  1038.1]
+   7. o1-2024-12-17             Rating:   995.8 [  969.5,  1023.2]
+   8. gemini-2.0-flash-001      Rating:   995.1 [  962.0,  1015.2]
+   9. gpt-4o-mini-2024-07-18    Rating:   982.7 [  945.2,   999.6]
+  10. qwen2.5-coder-32b-instruct Rating:   975.1 [  958.7,  1016.2]
+  11. qwen2.5-72b-instruct      Rating:   964.2 [  954.0,  1010.1]
+  12. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   931.6 [  898.8,   954.3]
+
+OpenGVLab_InternVL3_38B (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1155.9 [ 1130.6,  1185.8]
+   2. o3-mini-2025-01-31        Rating:  1135.3 [ 1081.9,  1136.5]
+   3. o1-mini-2024-09-12        Rating:  1132.8 [ 1100.7,  1158.0]
+   4. claude-3-5-haiku-20241022 Rating:  1124.9 [ 1096.8,  1154.2]
+   5. gpt-4o-2024-11-20         Rating:  1017.8 [  972.4,  1025.9]
+   6. o1-2024-12-17             Rating:  1005.8 [  975.0,  1028.8]
+   7. gemini-2.0-pro-exp-02-05  Rating:   999.1 [  989.1,  1047.3]
+   8. qwen2.5-coder-32b-instruct Rating:   944.8 [  909.5,   966.4]
+   9. gemini-2.0-flash-001      Rating:   920.5 [  892.6,   949.8]
+  10. qwen2.5-72b-instruct      Rating:   885.4 [  876.7,   931.9]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   845.4 [  824.0,   881.1]
+  12. gpt-4o-mini-2024-07-18    Rating:   832.3 [  814.4,   869.2]
+
+gpt_4_1 (without_execution):
+   1. o3-mini-2025-01-31        Rating:  1208.6 [ 1168.3,  1221.4]
+   2. o1-mini-2024-09-12        Rating:  1114.6 [ 1096.3,  1152.1]
+   3. claude-3-5-sonnet-20241022 Rating:  1085.6 [ 1041.2,  1100.5]
+   4. gemini-2.0-pro-exp-02-05  Rating:  1040.2 [ 1011.0,  1064.8]
+   5. o1-2024-12-17             Rating:  1030.2 [ 1009.9,  1065.8]
+   6. gpt-4o-2024-11-20         Rating:  1028.1 [  995.2,  1050.6]
+   7. claude-3-5-haiku-20241022 Rating:   992.9 [  976.7,  1033.6]
+   8. gemini-2.0-flash-001      Rating:   982.9 [  949.5,  1006.1]
+   9. qwen2.5-coder-32b-instruct Rating:   913.8 [  890.2,   945.3]
+  10. qwen2.5-72b-instruct      Rating:   896.3 [  876.0,   927.4]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   888.8 [  853.2,   909.2]
+  12. gpt-4o-mini-2024-07-18    Rating:   817.9 [  804.5,   857.9]
+
+OpenGVLab_InternVL3_78B (with_execution):
+   1. gpt-4o-2024-11-20         Rating:  1047.4 [  995.3,  1049.5]
+   2. gemini-2.0-pro-exp-02-05  Rating:  1030.9 [ 1008.4,  1065.1]
+   3. o3-mini-2025-01-31        Rating:  1030.5 [ 1010.5,  1063.7]
+   4. claude-3-5-haiku-20241022 Rating:  1023.9 [  997.5,  1056.4]
+   5. claude-3-5-sonnet-20241022 Rating:  1023.2 [ 1007.6,  1060.8]
+   6. o1-2024-12-17             Rating:  1021.7 [  977.9,  1033.5]
+   7. gemini-2.0-flash-001      Rating:   982.5 [  959.8,  1013.0]
+   8. qwen2.5-72b-instruct      Rating:   976.5 [  948.3,  1002.3]
+   9. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   973.1 [  943.5,   999.5]
+  10. o1-mini-2024-09-12        Rating:   972.4 [  952.3,  1004.5]
+  11. qwen2.5-coder-32b-instruct Rating:   967.1 [  933.0,   988.5]
+  12. gpt-4o-mini-2024-07-18    Rating:   951.0 [  934.5,   991.8]
+
+gpt_4_1_mini (without_execution):
+   1. o3-mini-2025-01-31        Rating:  1200.3 [ 1164.3,  1213.4]
+   2. o1-mini-2024-09-12        Rating:  1126.9 [ 1100.4,  1155.0]
+   3. o1-2024-12-17             Rating:  1055.3 [ 1019.4,  1070.7]
+   4. gemini-2.0-pro-exp-02-05  Rating:  1044.8 [ 1015.4,  1073.0]
+   5. gpt-4o-2024-11-20         Rating:  1023.7 [  996.1,  1048.6]
+   6. claude-3-5-sonnet-20241022 Rating:  1018.7 [  997.6,  1056.6]
+   7. gemini-2.0-flash-001      Rating:   993.9 [  964.0,  1021.5]
+   8. claude-3-5-haiku-20241022 Rating:   971.8 [  941.1,   998.2]
+   9. qwen2.5-coder-32b-instruct Rating:   940.7 [  917.7,   971.5]
+  10. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   901.5 [  861.7,   917.5]
+  11. qwen2.5-72b-instruct      Rating:   883.1 [  872.9,   925.6]
+  12. gpt-4o-mini-2024-07-18    Rating:   839.4 [  825.0,   877.6]
+
+OpenGVLab_InternVL3_78B (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1225.9 [ 1195.1,  1248.2]
+   2. o3-mini-2025-01-31        Rating:  1174.6 [ 1112.7,  1164.2]
+   3. claude-3-5-haiku-20241022 Rating:  1165.1 [ 1143.7,  1201.7]
+   4. o1-mini-2024-09-12        Rating:  1115.8 [ 1098.3,  1154.5]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1016.6 [  995.1,  1050.8]
+   6. gpt-4o-2024-11-20         Rating:  1010.5 [  971.7,  1026.7]
+   7. o1-2024-12-17             Rating:   998.4 [  953.5,  1008.1]
+   8. gemini-2.0-flash-001      Rating:   913.4 [  900.7,   957.0]
+   9. qwen2.5-coder-32b-instruct Rating:   899.2 [  887.1,   940.8]
+  10. qwen2.5-72b-instruct      Rating:   862.6 [  848.5,   901.9]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   823.1 [  796.3,   850.0]
+  12. gpt-4o-mini-2024-07-18    Rating:   794.8 [  769.4,   825.3]
+
+gpt_4_1_mini (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1195.5 [ 1144.4,  1198.3]
+   2. o1-mini-2024-09-12        Rating:  1106.7 [ 1073.3,  1131.5]
+   3. gemini-2.0-pro-exp-02-05  Rating:  1052.7 [ 1021.2,  1080.3]
+   4. o1-2024-12-17             Rating:  1039.4 [ 1016.0,  1070.5]
+   5. gpt-4o-2024-11-20         Rating:  1035.8 [  993.3,  1049.4]
+   6. claude-3-5-sonnet-20241022 Rating:  1017.6 [  996.5,  1054.7]
+   7. gemini-2.0-flash-001      Rating:   977.0 [  967.1,  1022.1]
+   8. claude-3-5-haiku-20241022 Rating:   976.7 [  962.5,  1019.6]
+   9. qwen2.5-coder-32b-instruct Rating:   934.4 [  913.8,   969.7]
+  10. qwen2.5-72b-instruct      Rating:   905.1 [  878.9,   935.5]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   898.4 [  860.3,   915.2]
+  12. gpt-4o-mini-2024-07-18    Rating:   860.6 [  837.8,   895.1]
+
+sonnet37v1 (without_execution):
+   1. o3-mini-2025-01-31        Rating:  1162.6 [ 1131.6,  1182.0]
+   2. o1-mini-2024-09-12        Rating:  1143.5 [ 1113.4,  1164.3]
+   3. claude-3-5-sonnet-20241022 Rating:  1136.6 [ 1103.7,  1158.9]
+   4. claude-3-5-haiku-20241022 Rating:  1088.4 [ 1052.2,  1106.7]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1023.6 [ 1008.5,  1060.3]
+   6. gpt-4o-2024-11-20         Rating:  1007.7 [  969.3,  1019.4]
+   7. o1-2024-12-17             Rating:   994.2 [  966.4,  1021.2]
+   8. gemini-2.0-flash-001      Rating:   963.5 [  952.0,  1004.5]
+   9. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   899.9 [  867.0,   921.6]
+  10. qwen2.5-coder-32b-instruct Rating:   896.8 [  875.0,   927.3]
+  11. qwen2.5-72b-instruct      Rating:   884.2 [  858.4,   909.6]
+  12. gpt-4o-mini-2024-07-18    Rating:   799.0 [  789.3,   839.5]
+
+qwen2_5_vl_32b (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1159.3 [ 1120.0,  1177.2]
+   2. claude-3-5-haiku-20241022 Rating:  1138.3 [ 1099.9,  1158.6]
+   3. o3-mini-2025-01-31        Rating:  1131.9 [ 1087.0,  1141.0]
+   4. o1-mini-2024-09-12        Rating:  1107.0 [ 1086.2,  1142.6]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1027.9 [ 1009.5,  1067.6]
+   6. o1-2024-12-17             Rating:  1016.8 [  972.4,  1026.2]
+   7. gpt-4o-2024-11-20         Rating:   998.7 [  966.8,  1023.0]
+   8. gemini-2.0-flash-001      Rating:   934.8 [  905.5,   963.2]
+   9. qwen2.5-coder-32b-instruct Rating:   915.4 [  901.1,   957.7]
+  10. qwen2.5-72b-instruct      Rating:   900.0 [  890.7,   944.3]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   863.4 [  837.4,   891.7]
+  12. gpt-4o-mini-2024-07-18    Rating:   806.5 [  789.1,   839.2]
+
+XiaomiMiMo_MiMo_VL_7B_RL (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1139.3 [ 1097.1,  1144.5]
+   2. o1-mini-2024-09-12        Rating:  1087.2 [ 1071.5,  1122.6]
+   3. gemini-2.0-pro-exp-02-05  Rating:  1043.9 [ 1008.7,  1060.8]
+   4. claude-3-5-sonnet-20241022 Rating:  1041.1 [ 1019.0,  1073.9]
+   5. o1-2024-12-17             Rating:  1027.9 [ 1007.8,  1055.9]
+   6. claude-3-5-haiku-20241022 Rating:  1026.6 [ 1000.8,  1053.0]
+   7. gpt-4o-2024-11-20         Rating:  1013.0 [  995.9,  1045.2]
+   8. qwen2.5-coder-32b-instruct Rating:   953.8 [  938.3,   987.3]
+   9. qwen2.5-72b-instruct      Rating:   952.2 [  920.6,   971.1]
+  10. gemini-2.0-flash-001      Rating:   933.2 [  914.2,   963.2]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   899.7 [  869.2,   919.1]
+  12. gpt-4o-mini-2024-07-18    Rating:   882.2 [  857.0,   906.1]
+
+XiaomiMiMo_MiMo_VL_7B_RL (without_execution):
+   1. o3-mini-2025-01-31        Rating:  1161.5 [ 1134.1,  1183.0]
+   2. o1-mini-2024-09-12        Rating:  1105.1 [ 1084.7,  1134.7]
+   3. claude-3-5-sonnet-20241022 Rating:  1093.0 [ 1068.6,  1122.0]
+   4. claude-3-5-haiku-20241022 Rating:  1052.0 [ 1017.4,  1072.5]
+   5. o1-2024-12-17             Rating:  1036.0 [  993.8,  1047.2]
+   6. gemini-2.0-pro-exp-02-05  Rating:  1031.2 [  999.6,  1054.1]
+   7. gpt-4o-2024-11-20         Rating:   996.1 [  966.2,  1018.9]
+   8. gemini-2.0-flash-001      Rating:   945.7 [  896.3,   948.6]
+   9. qwen2.5-72b-instruct      Rating:   925.1 [  904.3,   955.7]
+  10. qwen2.5-coder-32b-instruct Rating:   923.4 [  920.1,   974.1]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   889.2 [  866.0,   919.5]
+  12. gpt-4o-mini-2024-07-18    Rating:   841.7 [  833.7,   884.2]
+
+sonnet37v1 (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1176.9 [ 1144.7,  1199.5]
+   2. o1-mini-2024-09-12        Rating:  1109.1 [ 1081.7,  1134.9]
+   3. claude-3-5-sonnet-20241022 Rating:  1079.5 [ 1056.2,  1114.1]
+   4. claude-3-5-haiku-20241022 Rating:  1076.3 [ 1036.8,  1094.7]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1048.2 [ 1020.8,  1076.2]
+   6. gpt-4o-2024-11-20         Rating:  1016.7 [  996.6,  1049.5]
+   7. o1-2024-12-17             Rating:  1003.8 [  997.5,  1053.2]
+   8. gemini-2.0-flash-001      Rating:   966.3 [  938.5,   994.4]
+   9. qwen2.5-coder-32b-instruct Rating:   921.5 [  878.7,   934.2]
+  10. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   913.7 [  868.4,   925.9]
+  11. qwen2.5-72b-instruct      Rating:   871.9 [  859.5,   913.1]
+  12. gpt-4o-mini-2024-07-18    Rating:   816.0 [  788.6,   843.3]
+
+qwen2_5_vl_32b (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1158.4 [ 1108.7,  1162.9]
+   2. claude-3-5-haiku-20241022 Rating:  1081.2 [ 1056.1,  1114.4]
+   3. o1-mini-2024-09-12        Rating:  1077.7 [ 1057.7,  1115.1]
+   4. claude-3-5-sonnet-20241022 Rating:  1047.6 [ 1034.3,  1089.4]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1041.1 [ 1006.9,  1064.2]
+   6. gpt-4o-2024-11-20         Rating:  1036.8 [  988.5,  1041.3]
+   7. o1-2024-12-17             Rating:  1013.5 [  988.1,  1041.3]
+   8. gemini-2.0-flash-001      Rating:   955.8 [  929.0,   985.9]
+   9. qwen2.5-coder-32b-instruct Rating:   937.6 [  923.9,   980.9]
+  10. qwen2.5-72b-instruct      Rating:   911.4 [  889.6,   945.8]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   894.5 [  858.6,   913.7]
+  12. gpt-4o-mini-2024-07-18    Rating:   844.3 [  822.2,   878.8]
+
+qwen2_5_vl_72b (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1244.2 [ 1203.4,  1256.7]
+   2. claude-3-5-haiku-20241022 Rating:  1179.0 [ 1151.8,  1208.4]
+   3. o1-mini-2024-09-12        Rating:  1153.1 [ 1124.9,  1182.4]
+   4. o3-mini-2025-01-31        Rating:  1148.6 [ 1119.8,  1172.8]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1048.5 [ 1032.0,  1086.7]
+   6. gpt-4o-2024-11-20         Rating:   988.1 [  958.3,  1010.8]
+   7. o1-2024-12-17             Rating:   977.2 [  937.1,   992.8]
+   8. gemini-2.0-flash-001      Rating:   941.3 [  900.2,   955.9]
+   9. qwen2.5-coder-32b-instruct Rating:   882.8 [  858.3,   912.1]
+  10. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   836.6 [  816.7,   867.9]
+  11. qwen2.5-72b-instruct      Rating:   832.2 [  819.1,   872.0]
+  12. gpt-4o-mini-2024-07-18    Rating:   768.5 [  747.4,   801.4]
+
+qwen2_5_vl_72b (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1161.1 [ 1128.3,  1181.7]
+   2. claude-3-5-haiku-20241022 Rating:  1134.8 [ 1114.6,  1169.1]
+   3. o1-mini-2024-09-12        Rating:  1126.2 [ 1097.7,  1149.6]
+   4. claude-3-5-sonnet-20241022 Rating:  1083.4 [ 1055.9,  1113.6]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1059.1 [ 1039.6,  1094.3]
+   6. gpt-4o-2024-11-20         Rating:  1037.2 [  989.5,  1040.1]
+   7. o1-2024-12-17             Rating:  1023.4 [  993.0,  1046.1]
+   8. gemini-2.0-flash-001      Rating:   961.7 [  934.3,   991.4]
+   9. qwen2.5-coder-32b-instruct Rating:   902.4 [  879.1,   930.7]
+  10. qwen2.5-72b-instruct      Rating:   854.4 [  845.5,   898.2]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   854.4 [  819.1,   874.6]
+  12. gpt-4o-mini-2024-07-18    Rating:   801.8 [  781.4,   836.4]
+
+sonnet35v2 (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1260.3 [ 1227.5,  1281.6]
+   2. o1-mini-2024-09-12        Rating:  1208.9 [ 1178.6,  1234.4]
+   3. claude-3-5-haiku-20241022 Rating:  1166.1 [ 1149.8,  1206.9]
+   4. o3-mini-2025-01-31        Rating:  1155.0 [ 1106.9,  1162.1]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1031.3 [ 1008.4,  1068.0]
+   6. gpt-4o-2024-11-20         Rating:   981.3 [  952.7,  1009.7]
+   7. o1-2024-12-17             Rating:   943.7 [  914.4,   974.1]
+   8. gemini-2.0-flash-001      Rating:   923.5 [  904.2,   963.3]
+   9. qwen2.5-coder-32b-instruct Rating:   882.0 [  852.0,   906.5]
+  10. qwen2.5-72b-instruct      Rating:   858.1 [  825.7,   884.7]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   845.8 [  817.9,   876.2]
+  12. gpt-4o-mini-2024-07-18    Rating:   743.9 [  721.7,   776.2]
+
+moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution):
+   1. o3-mini-2025-01-31        Rating:  1092.8 [ 1053.3,  1102.6]
+   2. o1-mini-2024-09-12        Rating:  1087.6 [ 1060.3,  1111.1]
+   3. claude-3-5-sonnet-20241022 Rating:  1067.8 [ 1035.5,  1088.6]
+   4. claude-3-5-haiku-20241022 Rating:  1047.9 [ 1020.0,  1072.4]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1039.7 [ 1022.1,  1073.7]
+   6. gpt-4o-2024-11-20         Rating:  1016.3 [  985.1,  1036.4]
+   7. o1-2024-12-17             Rating:   994.5 [  965.4,  1012.2]
+   8. qwen2.5-72b-instruct      Rating:   946.1 [  944.4,   992.1]
+   9. qwen2.5-coder-32b-instruct Rating:   945.5 [  923.6,   976.0]
+  10. gemini-2.0-flash-001      Rating:   935.1 [  911.5,   961.0]
+  11. gpt-4o-mini-2024-07-18    Rating:   913.8 [  896.4,   947.3]
+  12. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   912.6 [  878.6,   928.7]
+
+sonnet35v2 (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1187.1 [ 1128.3,  1187.0]
+   2. claude-3-5-sonnet-20241022 Rating:  1183.6 [ 1167.5,  1223.2]
+   3. o1-mini-2024-09-12        Rating:  1162.6 [ 1141.1,  1197.9]
+   4. claude-3-5-haiku-20241022 Rating:  1153.3 [ 1126.2,  1184.7]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1044.1 [ 1022.9,  1081.7]
+   6. gpt-4o-2024-11-20         Rating:  1032.3 [  990.5,  1046.7]
+   7. o1-2024-12-17             Rating:   971.8 [  947.4,  1004.0]
+   8. gemini-2.0-flash-001      Rating:   941.2 [  923.5,   978.5]
+   9. qwen2.5-coder-32b-instruct Rating:   900.2 [  874.7,   930.8]
+  10. qwen2.5-72b-instruct      Rating:   858.1 [  828.3,   882.7]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   816.4 [  782.3,   837.4]
+  12. gpt-4o-mini-2024-07-18    Rating:   749.4 [  728.1,   782.6]
+
+moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1115.0 [ 1076.9,  1124.1]
+   2. o1-mini-2024-09-12        Rating:  1084.8 [ 1051.5,  1099.9]
+   3. gemini-2.0-pro-exp-02-05  Rating:  1040.9 [ 1013.5,  1061.7]
+   4. claude-3-5-sonnet-20241022 Rating:  1039.4 [ 1020.9,  1072.8]
+   5. gpt-4o-2024-11-20         Rating:  1027.7 [  996.3,  1046.1]
+   6. claude-3-5-haiku-20241022 Rating:  1024.1 [  998.4,  1050.4]
+   7. o1-2024-12-17             Rating:  1017.9 [  987.4,  1035.1]
+   8. qwen2.5-coder-32b-instruct Rating:   953.0 [  937.7,   983.6]
+   9. qwen2.5-72b-instruct      Rating:   948.8 [  933.0,   984.3]
+  10. gemini-2.0-flash-001      Rating:   947.6 [  929.7,   977.9]
+  11. gpt-4o-mini-2024-07-18    Rating:   915.2 [  897.3,   944.8]
+  12. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   885.4 [  867.8,   915.4]
+
+sonnet4 (without_execution):
+   1. o3-mini-2025-01-31        Rating:  1189.0 [ 1167.4,  1224.1]
+   2. o1-mini-2024-09-12        Rating:  1157.5 [ 1103.6,  1160.4]
+   3. claude-3-5-sonnet-20241022 Rating:  1089.4 [ 1064.3,  1122.4]
+   4. gemini-2.0-pro-exp-02-05  Rating:  1038.5 [ 1012.2,  1069.7]
+   5. gpt-4o-2024-11-20         Rating:  1037.5 [  991.6,  1046.7]
+   6. o1-2024-12-17             Rating:  1017.3 [  992.8,  1051.8]
+   7. claude-3-5-haiku-20241022 Rating:   996.2 [  969.1,  1028.1]
+   8. gemini-2.0-flash-001      Rating:   983.6 [  953.7,  1010.4]
+   9. qwen2.5-coder-32b-instruct Rating:   912.9 [  892.1,   949.9]
+  10. qwen2.5-72b-instruct      Rating:   898.9 [  869.1,   923.8]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   852.4 [  827.5,   885.0]
+  12. gpt-4o-mini-2024-07-18    Rating:   826.9 [  814.3,   870.4]
+
+gemma_3_27b (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1147.8 [ 1109.2,  1163.4]
+   2. gemini-2.0-pro-exp-02-05  Rating:  1099.5 [ 1075.0,  1132.3]
+   3. claude-3-5-sonnet-20241022 Rating:  1080.0 [ 1059.6,  1115.4]
+   4. claude-3-5-haiku-20241022 Rating:  1078.6 [ 1076.1,  1134.1]
+   5. o1-mini-2024-09-12        Rating:  1072.9 [ 1040.6,  1099.5]
+   6. o1-2024-12-17             Rating:  1048.4 [ 1024.3,  1082.5]
+   7. gpt-4o-2024-11-20         Rating:  1025.2 [  974.1,  1029.8]
+   8. gemini-2.0-flash-001      Rating:   976.7 [  950.9,  1007.7]
+   9. qwen2.5-coder-32b-instruct Rating:   927.9 [  902.6,   957.9]
+  10. qwen2.5-72b-instruct      Rating:   864.9 [  843.8,   898.6]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   845.7 [  810.5,   863.4]
+  12. gpt-4o-mini-2024-07-18    Rating:   832.5 [  798.6,   855.7]
+
+gemma_3_27b (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1173.5 [ 1144.2,  1200.7]
+   2. claude-3-5-haiku-20241022 Rating:  1167.5 [ 1145.8,  1205.0]
+   3. gemini-2.0-pro-exp-02-05  Rating:  1149.3 [ 1112.8,  1169.8]
+   4. o3-mini-2025-01-31        Rating:  1147.2 [ 1119.5,  1174.7]
+   5. o1-mini-2024-09-12        Rating:  1110.4 [ 1076.5,  1133.9]
+   6. o1-2024-12-17             Rating:  1030.3 [ 1011.3,  1069.6]
+   7. gpt-4o-2024-11-20         Rating:   985.4 [  947.7,  1004.2]
+   8. gemini-2.0-flash-001      Rating:   947.4 [  921.3,   980.0]
+   9. qwen2.5-coder-32b-instruct Rating:   865.1 [  844.3,   898.0]
+  10. qwen2.5-72b-instruct      Rating:   835.1 [  822.2,   879.2]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   808.9 [  774.7,   826.9]
+  12. gpt-4o-mini-2024-07-18    Rating:   779.9 [  738.7,   794.0]
+
+sonnet4 (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1189.5 [ 1149.5,  1206.3]
+   2. o1-mini-2024-09-12        Rating:  1083.6 [ 1053.5,  1112.2]
+   3. gemini-2.0-pro-exp-02-05  Rating:  1065.4 [ 1030.6,  1086.7]
+   4. o1-2024-12-17             Rating:  1045.7 [ 1018.8,  1074.6]
+   5. gpt-4o-2024-11-20         Rating:  1044.6 [ 1004.0,  1058.9]
+   6. claude-3-5-sonnet-20241022 Rating:  1017.6 [  995.2,  1054.3]
+   7. gemini-2.0-flash-001      Rating:  1001.3 [  967.3,  1026.9]
+   8. claude-3-5-haiku-20241022 Rating:   979.5 [  977.2,  1036.0]
+   9. qwen2.5-coder-32b-instruct Rating:   941.7 [  907.9,   966.3]
+  10. qwen2.5-72b-instruct      Rating:   906.3 [  873.6,   931.8]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   884.4 [  861.9,   920.0]
+  12. gpt-4o-mini-2024-07-18    Rating:   840.3 [  816.2,   872.4]
+
+gpt_4o_mini (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1203.6 [ 1154.8,  1215.1]
+   2. claude-3-5-haiku-20241022 Rating:  1173.6 [ 1132.9,  1191.1]
+   3. o1-mini-2024-09-12        Rating:  1162.5 [ 1127.8,  1182.4]
+   4. o3-mini-2025-01-31        Rating:  1125.5 [ 1086.2,  1141.8]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1042.0 [ 1022.2,  1077.8]
+   6. gpt-4o-2024-11-20         Rating:  1016.2 [  989.0,  1044.6]
+   7. o1-2024-12-17             Rating:   953.1 [  932.2,   990.7]
+   8. qwen2.5-coder-32b-instruct Rating:   925.6 [  907.6,   965.0]
+   9. gemini-2.0-flash-001      Rating:   890.1 [  848.4,   908.1]
+  10. qwen2.5-72b-instruct      Rating:   858.4 [  850.2,   908.5]
+  11. gpt-4o-mini-2024-07-18    Rating:   827.7 [  801.8,   860.3]
+  12. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   821.6 [  803.0,   862.1]
+
+gpt_4o_mini (with_execution):
+   1. claude-3-5-haiku-20241022 Rating:  1179.7 [ 1154.5,  1212.5]
+   2. o3-mini-2025-01-31        Rating:  1143.7 [ 1090.4,  1142.7]
+   3. o1-mini-2024-09-12        Rating:  1122.6 [ 1093.0,  1151.9]
+   4. claude-3-5-sonnet-20241022 Rating:  1115.8 [ 1091.3,  1151.2]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1048.3 [ 1029.1,  1088.1]
+   6. gpt-4o-2024-11-20         Rating:  1041.0 [ 1000.6,  1058.5]
+   7. o1-2024-12-17             Rating:   975.1 [  942.9,  1001.7]
+   8. gemini-2.0-flash-001      Rating:   926.2 [  888.4,   948.6]
+   9. qwen2.5-coder-32b-instruct Rating:   906.4 [  884.4,   940.7]
+  10. qwen2.5-72b-instruct      Rating:   865.9 [  861.6,   920.7]
+  11. gpt-4o-mini-2024-07-18    Rating:   853.0 [  817.4,   875.2]
+  12. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   822.3 [  798.6,   852.6]
+
+gpt_4o (without_execution):
+   1. o3-mini-2025-01-31        Rating:  1169.0 [ 1132.4,  1185.5]
+   2. claude-3-5-sonnet-20241022 Rating:  1155.3 [ 1110.8,  1165.3]
+   3. o1-mini-2024-09-12        Rating:  1089.0 [ 1066.8,  1120.1]
+   4. claude-3-5-haiku-20241022 Rating:  1076.6 [ 1040.8,  1097.2]
+   5. gpt-4o-2024-11-20         Rating:  1019.6 [  993.9,  1045.1]
+   6. o1-2024-12-17             Rating:  1015.7 [  990.8,  1045.0]
+   7. gemini-2.0-pro-exp-02-05  Rating:  1011.8 [  998.5,  1052.4]
+   8. gemini-2.0-flash-001      Rating:   964.9 [  923.9,   977.6]
+   9. qwen2.5-coder-32b-instruct Rating:   915.4 [  890.0,   945.9]
+  10. qwen2.5-72b-instruct      Rating:   890.0 [  875.4,   927.2]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   856.5 [  836.5,   892.2]
+  12. gpt-4o-mini-2024-07-18    Rating:   836.1 [  814.5,   872.8]
+
+glm_4_5v (without_execution):
+   1. claude-3-5-sonnet-20241022 Rating:  1178.0 [ 1144.7,  1201.1]
+   2. o3-mini-2025-01-31        Rating:  1144.4 [ 1091.0,  1140.0]
+   3. o1-mini-2024-09-12        Rating:  1143.7 [ 1127.1,  1178.3]
+   4. claude-3-5-haiku-20241022 Rating:  1134.0 [ 1113.4,  1170.3]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1058.5 [ 1019.5,  1073.6]
+   6. gpt-4o-2024-11-20         Rating:  1005.4 [  963.9,  1016.3]
+   7. o1-2024-12-17             Rating:   975.7 [  956.2,  1009.6]
+   8. qwen2.5-coder-32b-instruct Rating:   920.6 [  892.8,   945.2]
+   9. gemini-2.0-flash-001      Rating:   904.2 [  890.5,   945.7]
+  10. qwen2.5-72b-instruct      Rating:   873.9 [  874.6,   927.3]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   851.6 [  815.9,   867.8]
+  12. gpt-4o-mini-2024-07-18    Rating:   810.2 [  791.0,   842.3]
+
+glm_4_5v (with_execution):
+   1. o1-mini-2024-09-12        Rating:  1123.1 [ 1093.0,  1146.6]
+   2. o3-mini-2025-01-31        Rating:  1114.3 [ 1088.5,  1139.8]
+   3. claude-3-5-haiku-20241022 Rating:  1088.3 [ 1072.5,  1129.0]
+   4. claude-3-5-sonnet-20241022 Rating:  1081.0 [ 1068.4,  1121.1]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1022.1 [  994.5,  1045.7]
+   6. gpt-4o-2024-11-20         Rating:  1021.1 [  984.8,  1035.0]
+   7. o1-2024-12-17             Rating:  1015.6 [  986.7,  1039.0]
+   8. gemini-2.0-flash-001      Rating:   961.3 [  933.8,   984.9]
+   9. qwen2.5-coder-32b-instruct Rating:   925.6 [  912.1,   962.1]
+  10. qwen2.5-72b-instruct      Rating:   914.1 [  896.1,   946.8]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   879.1 [  840.1,   892.4]
+  12. gpt-4o-mini-2024-07-18    Rating:   854.2 [  818.9,   866.3]
+
+gpt_4o (with_execution):
+   1. o3-mini-2025-01-31        Rating:  1184.1 [ 1155.8,  1209.1]
+   2. o1-mini-2024-09-12        Rating:  1079.7 [ 1043.1,  1101.9]
+   3. claude-3-5-sonnet-20241022 Rating:  1076.8 [ 1043.3,  1102.1]
+   4. claude-3-5-haiku-20241022 Rating:  1060.5 [ 1043.7,  1101.8]
+   5. gemini-2.0-pro-exp-02-05  Rating:  1054.2 [ 1018.3,  1076.1]
+   6. o1-2024-12-17             Rating:  1043.8 [ 1004.3,  1061.4]
+   7. gpt-4o-2024-11-20         Rating:  1035.6 [ 1004.3,  1060.4]
+   8. gemini-2.0-flash-001      Rating:   965.9 [  931.1,   986.1]
+   9. qwen2.5-coder-32b-instruct Rating:   909.2 [  888.8,   944.2]
+  10. qwen2.5-72b-instruct      Rating:   887.5 [  870.6,   924.3]
+  11. llama-3.3-70b-instruct-bf16-hyperbolic Rating:   868.4 [  845.2,   903.6]
+  12. gpt-4o-mini-2024-07-18    Rating:   834.4 [  812.6,   867.1]
+
+
+Battle Statistics:
+-------------------------
+
+Human Votes:
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 2044, 'vote_left': 2118, 'vote_both_bad': 257, 'vote_tie': 312}
+
+gpt_4_1 (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_tie': 525, 'vote_left': 2643, 'vote_right': 1563}
+
+OpenGVLab_InternVL3_38B (with_execution):
+  Total battles: 4716
+  Unique models: 12
+  Vote distribution: {'vote_right': 1077, 'vote_left': 3025, 'vote_tie': 614}
+
+OpenGVLab_InternVL3_38B (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1239, 'vote_left': 3173, 'vote_tie': 319}
+
+gpt_4_1 (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_left': 2459, 'vote_right': 1780, 'vote_tie': 491, 'vote_both_bad': 1}
+
+OpenGVLab_InternVL3_78B (with_execution):
+  Total battles: 4702
+  Unique models: 12
+  Vote distribution: {'vote_right': 1361, 'vote_left': 2717, 'vote_tie': 624}
+
+gpt_4_1_mini (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_left': 2901, 'vote_right': 1224, 'vote_tie': 606}
+
+OpenGVLab_InternVL3_78B (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_left': 2782, 'vote_right': 1577, 'vote_tie': 372}
+
+gpt_4_1_mini (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1281, 'vote_left': 3027, 'vote_tie': 423}
+
+sonnet37v1 (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 2032, 'vote_left': 2050, 'vote_tie': 649}
+
+qwen2_5_vl_32b (without_execution):
+  Total battles: 4730
+  Unique models: 12
+  Vote distribution: {'vote_left': 2851, 'vote_right': 1498, 'vote_tie': 380, 'vote_both_bad': 1}
+
+XiaomiMiMo_MiMo_VL_7B_RL (with_execution):
+  Total battles: 4501
+  Unique models: 12
+  Vote distribution: {'vote_right': 1026, 'vote_left': 2333, 'vote_tie': 1038, 'vote_both_bad': 104}
+
+XiaomiMiMo_MiMo_VL_7B_RL (without_execution):
+  Total battles: 4569
+  Unique models: 12
+  Vote distribution: {'vote_left': 2206, 'vote_right': 1532, 'vote_tie': 615, 'vote_both_bad': 216}
+
+sonnet37v1 (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1802, 'vote_left': 2440, 'vote_tie': 489}
+
+qwen2_5_vl_32b (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1166, 'vote_left': 3132, 'vote_tie': 433}
+
+qwen2_5_vl_72b (without_execution):
+  Total battles: 4730
+  Unique models: 12
+  Vote distribution: {'vote_right': 2162, 'vote_left': 2127, 'vote_tie': 441}
+
+qwen2_5_vl_72b (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1889, 'vote_left': 2308, 'vote_tie': 534}
+
+sonnet35v2 (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 2253, 'vote_left': 2301, 'vote_tie': 172, 'vote_both_bad': 5}
+
+moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution):
+  Total battles: 4611
+  Unique models: 12
+  Vote distribution: {'vote_tie': 1055, 'vote_right': 983, 'vote_left': 2480, 'vote_both_bad': 93}
+
+sonnet35v2 (with_execution):
+  Total battles: 4730
+  Unique models: 12
+  Vote distribution: {'vote_right': 1959, 'vote_left': 2658, 'vote_tie': 108, 'vote_both_bad': 5}
+
+moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution):
+  Total battles: 4553
+  Unique models: 12
+  Vote distribution: {'vote_right': 963, 'vote_tie': 1238, 'vote_left': 2255, 'vote_both_bad': 97}
+
+sonnet4 (without_execution):
+  Total battles: 4729
+  Unique models: 12
+  Vote distribution: {'vote_right': 2116, 'vote_left': 2468, 'vote_tie': 145}
+
+gemma_3_27b (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1261, 'vote_left': 3154, 'vote_tie': 316}
+
+gemma_3_27b (without_execution):
+  Total battles: 4730
+  Unique models: 12
+  Vote distribution: {'vote_right': 1784, 'vote_left': 2767, 'vote_tie': 179}
+
+sonnet4 (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1708, 'vote_left': 2848, 'vote_tie': 175}
+
+gpt_4o_mini (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1968, 'vote_left': 2679, 'vote_tie': 84}
+
+gpt_4o_mini (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 2060, 'vote_left': 2519, 'vote_tie': 152}
+
+gpt_4o (without_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_tie': 616, 'vote_right': 2043, 'vote_left': 2072}
+
+glm_4_5v (without_execution):
+  Total battles: 4725
+  Unique models: 12
+  Vote distribution: {'vote_left': 2413, 'vote_right': 1542, 'vote_tie': 769, 'vote_both_bad': 1}
+
+glm_4_5v (with_execution):
+  Total battles: 4725
+  Unique models: 12
+  Vote distribution: {'vote_right': 1200, 'vote_left': 2598, 'vote_tie': 927}
+
+gpt_4o (with_execution):
+  Total battles: 4731
+  Unique models: 12
+  Vote distribution: {'vote_right': 1946, 'vote_left': 2456, 'vote_tie': 329}
+
+
+Model Win/Tie/Loss Statistics:
+-----------------------------------
+
+Human Votes:
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-haiku-20241022 489    66     194     749     65.3   8.8    25.9  
+o3-mini-2025-01-31        462    87     185     734     62.9   11.9   25.2  
+o1-mini-2024-09-12        411    80     208     699     58.8   11.4   29.8  
+claude-3-5-sonnet-20241022 355    68     291     714     49.7   9.5    40.8  
+gpt-4o-2024-11-20         845    220    645     1710    49.4   12.9   37.7  
+gemini-2.0-pro-exp-02-05  322    86     266     674     47.8   12.8   39.5  
+o1-2024-12-17             328    77     292     697     47.1   11.0   41.9  
+gemini-2.0-flash-001      281    78     376     735     38.2   10.6   51.2  
+qwen2.5-coder-32b-instruct 203    98     404     705     28.8   13.9   57.3  
+qwen2.5-72b-instruct      173    97     408     678     25.5   14.3   60.2  
+gpt-4o-mini-2024-07-18    173    97     473     743     23.3   13.1   63.7  
+llama-3.3-70b-instruct-bf16-hyperbolic 120    84     420     624     19.2   13.5   67.3  
+
+gpt_4_1 (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        513    83     138     734     69.9   11.3   18.8  
+o1-mini-2024-09-12        402    78     219     699     57.5   11.2   31.3  
+gemini-2.0-pro-exp-02-05  365    65     244     674     54.2   9.6    36.2  
+o1-2024-12-17             358    62     277     697     51.4   8.9    39.7  
+gpt-4o-2024-11-20         801    201    708     1710    46.8   11.8   41.4  
+claude-3-5-sonnet-20241022 334    81     299     714     46.8   11.3   41.9  
+claude-3-5-haiku-20241022 335    79     335     749     44.7   10.5   44.7  
+gemini-2.0-flash-001      308    92     335     735     41.9   12.5   45.6  
+qwen2.5-coder-32b-instruct 237    79     389     705     33.6   11.2   55.2  
+qwen2.5-72b-instruct      206    76     396     678     30.4   11.2   58.4  
+llama-3.3-70b-instruct-bf16-hyperbolic 180    60     384     624     28.8   9.6    61.5  
+gpt-4o-mini-2024-07-18    167    94     482     743     22.5   12.7   64.9  
+
+OpenGVLab_InternVL3_38B (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 359    70     284     713     50.4   9.8    39.8  
+o1-mini-2024-09-12        343    77     279     699     49.1   11.0   39.9  
+o3-mini-2025-01-31        352    110    269     731     48.2   15.0   36.8  
+gemini-2.0-pro-exp-02-05  310    73     289     672     46.1   10.9   43.0  
+claude-3-5-haiku-20241022 344    78     325     747     46.1   10.4   43.5  
+gpt-4o-2024-11-20         772    219    710     1701    45.4   12.9   41.7  
+qwen2.5-coder-32b-instruct 294    83     324     701     41.9   11.8   46.2  
+o1-2024-12-17             286    114    297     697     41.0   16.4   42.6  
+qwen2.5-72b-instruct      271    95     310     676     40.1   14.1   45.9  
+gemini-2.0-flash-001      293    116    326     735     39.9   15.8   44.4  
+gpt-4o-mini-2024-07-18    283    108    348     739     38.3   14.6   47.1  
+llama-3.3-70b-instruct-bf16-hyperbolic 195    85     341     621     31.4   13.7   54.9  
+
+OpenGVLab_InternVL3_38B (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 496    31     187     714     69.5   4.3    26.2  
+claude-3-5-haiku-20241022 498    24     227     749     66.5   3.2    30.3  
+o1-mini-2024-09-12        455    44     200     699     65.1   6.3    28.6  
+o3-mini-2025-01-31        442    68     224     734     60.2   9.3    30.5  
+gemini-2.0-pro-exp-02-05  339    31     304     674     50.3   4.6    45.1  
+o1-2024-12-17             325    48     324     697     46.6   6.9    46.5  
+gpt-4o-2024-11-20         777    134    799     1710    45.4   7.8    46.7  
+qwen2.5-coder-32b-instruct 259    60     386     705     36.7   8.5    54.8  
+gemini-2.0-flash-001      266    41     428     735     36.2   5.6    58.2  
+qwen2.5-72b-instruct      215    61     402     678     31.7   9.0    59.3  
+llama-3.3-70b-instruct-bf16-hyperbolic 163    35     426     624     26.1   5.6    68.3  
+gpt-4o-mini-2024-07-18    177    61     505     743     23.8   8.2    68.0  
+
+gpt_4_1 (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        509    96     129     734     69.3   13.1   17.6  
+o1-mini-2024-09-12        429    80     190     699     61.4   11.4   27.2  
+claude-3-5-sonnet-20241022 394    62     258     714     55.2   8.7    36.1  
+gemini-2.0-pro-exp-02-05  342    56     276     674     50.7   8.3    40.9  
+o1-2024-12-17             352    70     275     697     50.5   10.0   39.5  
+gpt-4o-2024-11-20         811    178    721     1710    47.4   10.4   42.2  
+claude-3-5-haiku-20241022 344    67     338     749     45.9   8.9    45.1  
+gemini-2.0-flash-001      297    88     350     735     40.4   12.0   47.6  
+qwen2.5-coder-32b-instruct 228    74     403     705     32.3   10.5   57.2  
+qwen2.5-72b-instruct      207    70     401     678     30.5   10.3   59.1  
+llama-3.3-70b-instruct-bf16-hyperbolic 178    53     393     624     28.5   8.5    63.0  
+gpt-4o-mini-2024-07-18    148    90     505     743     19.9   12.1   68.0  
+
+OpenGVLab_InternVL3_78B (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        360    89     282     731     49.2   12.2   38.6  
+gemini-2.0-pro-exp-02-05  330    81     261     672     49.1   12.1   38.8  
+claude-3-5-sonnet-20241022 345    90     275     710     48.6   12.7   38.7  
+claude-3-5-haiku-20241022 360    80     303     743     48.5   10.8   40.8  
+gpt-4o-2024-11-20         779    260    665     1704    45.7   15.3   39.0  
+o1-2024-12-17             304    86     301     691     44.0   12.4   43.6  
+gemini-2.0-flash-001      293    108    331     732     40.0   14.8   45.2  
+o1-mini-2024-09-12        274    92     328     694     39.5   13.3   47.3  
+qwen2.5-72b-instruct      263    92     319     674     39.0   13.6   47.3  
+llama-3.3-70b-instruct-bf16-hyperbolic 241    76     301     618     39.0   12.3   48.7  
+gpt-4o-mini-2024-07-18    277    94     367     738     37.5   12.7   49.7  
+qwen2.5-coder-32b-instruct 252    100    345     697     36.2   14.3   49.5  
+
+gpt_4_1_mini (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        495    116    123     734     67.4   15.8   16.8  
+o1-mini-2024-09-12        436    74     189     699     62.4   10.6   27.0  
+gemini-2.0-pro-exp-02-05  339    77     258     674     50.3   11.4   38.3  
+o1-2024-12-17             343    103    251     697     49.2   14.8   36.0  
+claude-3-5-sonnet-20241022 342    73     299     714     47.9   10.2   41.9  
+gpt-4o-2024-11-20         788    235    687     1710    46.1   13.7   40.2  
+gemini-2.0-flash-001      304    105    326     735     41.4   14.3   44.4  
+claude-3-5-haiku-20241022 305    68     376     749     40.7   9.1    50.2  
+qwen2.5-coder-32b-instruct 243    99     363     705     34.5   14.0   51.5  
+llama-3.3-70b-instruct-bf16-hyperbolic 176    70     378     624     28.2   11.2   60.6  
+qwen2.5-72b-instruct      189    98     391     678     27.9   14.5   57.7  
+gpt-4o-mini-2024-07-18    165    94     484     743     22.2   12.7   65.1  
+
+OpenGVLab_InternVL3_78B (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 546    36     132     714     76.5   5.0    18.5  
+claude-3-5-haiku-20241022 542    22     185     749     72.4   2.9    24.7  
+o1-mini-2024-09-12        444    51     204     699     63.5   7.3    29.2  
+o3-mini-2025-01-31        457    83     194     734     62.3   11.3   26.4  
+gemini-2.0-pro-exp-02-05  338    44     292     674     50.1   6.5    43.3  
+gpt-4o-2024-11-20         769    140    801     1710    45.0   8.2    46.8  
+o1-2024-12-17             302    53     342     697     43.3   7.6    49.1  
+gemini-2.0-flash-001      267    62     406     735     36.3   8.4    55.2  
+qwen2.5-coder-32b-instruct 231    66     408     705     32.8   9.4    57.9  
+qwen2.5-72b-instruct      190    67     421     678     28.0   9.9    62.1  
+llama-3.3-70b-instruct-bf16-hyperbolic 140    43     441     624     22.4   6.9    70.7  
+gpt-4o-mini-2024-07-18    133    77     533     743     17.9   10.4   71.7  
+
+gpt_4_1_mini (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        502    74     158     734     68.4   10.1   21.5  
+o1-mini-2024-09-12        421    57     221     699     60.2   8.2    31.6  
+gemini-2.0-pro-exp-02-05  359    50     265     674     53.3   7.4    39.3  
+o1-2024-12-17             356    70     271     697     51.1   10.0   38.9  
+claude-3-5-sonnet-20241022 355    47     312     714     49.7   6.6    43.7  
+gpt-4o-2024-11-20         816    171    723     1710    47.7   10.0   42.3  
+claude-3-5-haiku-20241022 337    50     362     749     45.0   6.7    48.3  
+gemini-2.0-flash-001      322    75     338     735     43.8   10.2   46.0  
+qwen2.5-coder-32b-instruct 257    63     385     705     36.5   8.9    54.6  
+qwen2.5-72b-instruct      208    72     398     678     30.7   10.6   58.7  
+llama-3.3-70b-instruct-bf16-hyperbolic 185    48     391     624     29.6   7.7    62.7  
+gpt-4o-mini-2024-07-18    190    69     484     743     25.6   9.3    65.1  
+
+sonnet37v1 (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 452    70     192     714     63.3   9.8    26.9  
+o3-mini-2025-01-31        459    128    147     734     62.5   17.4   20.0  
+o1-mini-2024-09-12        432    106    161     699     61.8   15.2   23.0  
+claude-3-5-haiku-20241022 432    64     253     749     57.7   8.5    33.8  
+gemini-2.0-pro-exp-02-05  327    87     260     674     48.5   12.9   38.6  
+o1-2024-12-17             287    111    299     697     41.2   15.9   42.9  
+gpt-4o-2024-11-20         704    250    756     1710    41.2   14.6   44.2  
+gemini-2.0-flash-001      295    109    331     735     40.1   14.8   45.0  
+llama-3.3-70b-instruct-bf16-hyperbolic 181    76     367     624     29.0   12.2   58.8  
+qwen2.5-coder-32b-instruct 203    99     403     705     28.8   14.0   57.2  
+qwen2.5-72b-instruct      178    98     402     678     26.3   14.5   59.3  
+gpt-4o-mini-2024-07-18    132    100    511     743     17.8   13.5   68.8  
+
+qwen2_5_vl_32b (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 488    32     193     713     68.4   4.5    27.1  
+claude-3-5-haiku-20241022 498    34     217     749     66.5   4.5    29.0  
+o1-mini-2024-09-12        436    56     207     699     62.4   8.0    29.6  
+o3-mini-2025-01-31        440    83     211     734     59.9   11.3   28.7  
+gemini-2.0-pro-exp-02-05  355    42     277     674     52.7   6.2    41.1  
+o1-2024-12-17             320    55     322     697     45.9   7.9    46.2  
+gpt-4o-2024-11-20         760    141    809     1710    44.4   8.2    47.3  
+gemini-2.0-flash-001      271    61     402     734     36.9   8.3    54.8  
+qwen2.5-coder-32b-instruct 245    64     396     705     34.8   9.1    56.2  
+qwen2.5-72b-instruct      222    74     382     678     32.7   10.9   56.3  
+llama-3.3-70b-instruct-bf16-hyperbolic 166    51     407     624     26.6   8.2    65.2  
+gpt-4o-mini-2024-07-18    148    69     526     743     19.9   9.3    70.8  
+
+XiaomiMiMo_MiMo_VL_7B_RL (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        357    228    119     704     50.7   32.4   16.9  
+o1-mini-2024-09-12        335    178    151     664     50.5   26.8   22.7  
+claude-3-5-sonnet-20241022 308    136    225     669     46.0   20.3   33.6  
+gemini-2.0-pro-exp-02-05  277    148    217     642     43.1   23.1   33.8  
+claude-3-5-haiku-20241022 308    154    258     720     42.8   21.4   35.8  
+gpt-4o-2024-11-20         660    392    571     1623    40.7   24.2   35.2  
+o1-2024-12-17             268    192    206     666     40.2   28.8   30.9  
+qwen2.5-coder-32b-instruct 208    170    291     669     31.1   25.4   43.5  
+qwen2.5-72b-instruct      182    180    292     654     27.8   27.5   44.6  
+gemini-2.0-flash-001      186    193    320     699     26.6   27.6   45.8  
+llama-3.3-70b-instruct-bf16-hyperbolic 128    136    316     580     22.1   23.4   54.5  
+gpt-4o-mini-2024-07-18    142    177    393     712     19.9   24.9   55.2  
+
+XiaomiMiMo_MiMo_VL_7B_RL (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        446    121    136     703     63.4   17.2   19.3  
+o1-mini-2024-09-12        377    132    165     674     55.9   19.6   24.5  
+claude-3-5-sonnet-20241022 377    124    186     687     54.9   18.0   27.1  
+claude-3-5-haiku-20241022 356    114    252     722     49.3   15.8   34.9  
+gemini-2.0-pro-exp-02-05  298    112    246     656     45.4   17.1   37.5  
+o1-2024-12-17             303    119    254     676     44.8   17.6   37.6  
+gpt-4o-2024-11-20         631    335    679     1645    38.4   20.4   41.3  
+qwen2.5-coder-32b-instruct 228    124    334     686     33.2   18.1   48.7  
+qwen2.5-72b-instruct      199    132    331     662     30.1   19.9   50.0  
+gemini-2.0-flash-001      211    127    364     702     30.1   18.1   51.9  
+llama-3.3-70b-instruct-bf16-hyperbolic 159    100    348     607     26.2   16.5   57.3  
+gpt-4o-mini-2024-07-18    153    122    443     718     21.3   17.0   61.7  
+
+sonnet37v1 (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        489    95     150     734     66.6   12.9   20.4  
+o1-mini-2024-09-12        413    78     208     699     59.1   11.2   29.8  
+claude-3-5-sonnet-20241022 415    50     249     714     58.1   7.0    34.9  
+claude-3-5-haiku-20241022 422    42     285     749     56.3   5.6    38.1  
+gemini-2.0-pro-exp-02-05  352    55     267     674     52.2   8.2    39.6  
+o1-2024-12-17             332    80     285     697     47.6   11.5   40.9  
+gpt-4o-2024-11-20         801    201    708     1710    46.8   11.8   41.4  
+gemini-2.0-flash-001      290    80     365     735     39.5   10.9   49.7  
+qwen2.5-coder-32b-instruct 218    69     418     705     30.9   9.8    59.3  
+llama-3.3-70b-instruct-bf16-hyperbolic 190    56     378     624     30.4   9.0    60.6  
+qwen2.5-72b-instruct      186    82     410     678     27.4   12.1   60.5  
+gpt-4o-mini-2024-07-18    134    90     519     743     18.0   12.1   69.9  
+
+qwen2_5_vl_32b (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        473    65     196     734     64.4   8.9    26.7  
+claude-3-5-haiku-20241022 442    50     257     749     59.0   6.7    34.3  
+o1-mini-2024-09-12        405    61     233     699     57.9   8.7    33.3  
+claude-3-5-sonnet-20241022 393    52     269     714     55.0   7.3    37.7  
+gemini-2.0-pro-exp-02-05  346    47     281     674     51.3   7.0    41.7  
+o1-2024-12-17             326    69     302     697     46.8   9.9    43.3  
+gpt-4o-2024-11-20         782    201    727     1710    45.7   11.8   42.5  
+gemini-2.0-flash-001      288    65     382     735     39.2   8.8    52.0  
+qwen2.5-coder-32b-instruct 268    62     375     705     38.0   8.8    53.2  
+qwen2.5-72b-instruct      219    72     387     678     32.3   10.6   57.1  
+llama-3.3-70b-instruct-bf16-hyperbolic 180    53     391     624     28.8   8.5    62.7  
+gpt-4o-mini-2024-07-18    176    69     498     743     23.7   9.3    67.0  
+
+qwen2_5_vl_72b (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 547    47     120     714     76.6   6.6    16.8  
+claude-3-5-haiku-20241022 543    32     174     749     72.5   4.3    23.2  
+o1-mini-2024-09-12        463    61     175     699     66.2   8.7    25.0  
+o3-mini-2025-01-31        464    84     186     734     63.2   11.4   25.3  
+gemini-2.0-pro-exp-02-05  375    40     258     673     55.7   5.9    38.3  
+gpt-4o-2024-11-20         710    196    804     1710    41.5   11.5   47.0  
+o1-2024-12-17             280    74     343     697     40.2   10.6   49.2  
+gemini-2.0-flash-001      267    72     396     735     36.3   9.8    53.9  
+qwen2.5-coder-32b-instruct 200    82     423     705     28.4   11.6   60.0  
+qwen2.5-72b-instruct      170    64     444     678     25.1   9.4    65.5  
+llama-3.3-70b-instruct-bf16-hyperbolic 155    51     418     624     24.8   8.2    67.0  
+gpt-4o-mini-2024-07-18    115    79     548     742     15.5   10.6   73.9  
+
+qwen2_5_vl_72b (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-haiku-20241022 491    63     195     749     65.6   8.4    26.0  
+o3-mini-2025-01-31        471    94     169     734     64.2   12.8   23.0  
+o1-mini-2024-09-12        426    81     192     699     60.9   11.6   27.5  
+claude-3-5-sonnet-20241022 409    60     245     714     57.3   8.4    34.3  
+gemini-2.0-pro-exp-02-05  365    62     247     674     54.2   9.2    36.6  
+o1-2024-12-17             324    80     293     697     46.5   11.5   42.0  
+gpt-4o-2024-11-20         758    239    713     1710    44.3   14.0   41.7  
+gemini-2.0-flash-001      292    73     370     735     39.7   9.9    50.3  
+qwen2.5-coder-32b-instruct 206    89     410     705     29.2   12.6   58.2  
+qwen2.5-72b-instruct      172    88     418     678     25.4   13.0   61.7  
+llama-3.3-70b-instruct-bf16-hyperbolic 148    58     418     624     23.7   9.3    67.0  
+gpt-4o-mini-2024-07-18    135    81     527     743     18.2   10.9   70.9  
+
+sonnet35v2 (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 574    25     115     714     80.4   3.5    16.1  
+o1-mini-2024-09-12        530    14     155     699     75.8   2.0    22.2  
+claude-3-5-haiku-20241022 551    13     185     749     73.6   1.7    24.7  
+o3-mini-2025-01-31        474    39     221     734     64.6   5.3    30.1  
+gemini-2.0-pro-exp-02-05  369    15     290     674     54.7   2.2    43.0  
+gpt-4o-2024-11-20         767    70     873     1710    44.9   4.1    51.1  
+o1-2024-12-17             285    26     386     697     40.9   3.7    55.4  
+gemini-2.0-flash-001      294    32     409     735     40.0   4.4    55.6  
+qwen2.5-coder-32b-instruct 220    37     448     705     31.2   5.2    63.5  
+qwen2.5-72b-instruct      195    27     456     678     28.8   4.0    67.3  
+llama-3.3-70b-instruct-bf16-hyperbolic 175    23     426     624     28.0   3.7    68.3  
+gpt-4o-mini-2024-07-18    120    33     590     743     16.2   4.4    79.4  
+
+moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o1-mini-2024-09-12        342    154    176     672     50.9   22.9   26.2  
+claude-3-5-sonnet-20241022 348    133    221     702     49.6   18.9   31.5  
+claude-3-5-haiku-20241022 351    130    250     731     48.0   17.8   34.2  
+o3-mini-2025-01-31        337    208    176     721     46.7   28.8   24.4  
+gemini-2.0-pro-exp-02-05  300    162    204     666     45.0   24.3   30.6  
+gpt-4o-2024-11-20         620    449    585     1654    37.5   27.1   35.4  
+o1-2024-12-17             235    189    261     685     34.3   27.6   38.1  
+qwen2.5-72b-instruct      208    181    273     662     31.4   27.3   41.2  
+qwen2.5-coder-32b-instruct 206    166    313     685     30.1   24.2   45.7  
+gemini-2.0-flash-001      189    200    328     717     26.4   27.9   45.7  
+llama-3.3-70b-instruct-bf16-hyperbolic 150    128    326     604     24.8   21.2   54.0  
+gpt-4o-mini-2024-07-18    177    196    350     723     24.5   27.1   48.4  
+
+sonnet35v2 (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 528    16     169     713     74.1   2.2    23.7  
+o1-mini-2024-09-12        498    11     190     699     71.2   1.6    27.2  
+claude-3-5-haiku-20241022 528    9      212     749     70.5   1.2    28.3  
+o3-mini-2025-01-31        502    21     211     734     68.4   2.9    28.7  
+gemini-2.0-pro-exp-02-05  375    16     283     674     55.6   2.4    42.0  
+gpt-4o-2024-11-20         858    38     813     1709    50.2   2.2    47.6  
+o1-2024-12-17             314    18     365     697     45.1   2.6    52.4  
+gemini-2.0-flash-001      309    18     408     735     42.0   2.4    55.5  
+qwen2.5-coder-32b-instruct 242    21     442     705     34.3   3.0    62.7  
+qwen2.5-72b-instruct      196    16     466     678     28.9   2.4    68.7  
+llama-3.3-70b-instruct-bf16-hyperbolic 142    19     463     624     22.8   3.0    74.2  
+gpt-4o-mini-2024-07-18    125    23     595     743     16.8   3.1    80.1  
+
+moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        338    233    138     709     47.7   32.9   19.5  
+o1-mini-2024-09-12        314    185    169     668     47.0   27.7   25.3  
+claude-3-5-sonnet-20241022 321    136    231     688     46.7   19.8   33.6  
+claude-3-5-haiku-20241022 307    159    259     725     42.3   21.9   35.7  
+gemini-2.0-pro-exp-02-05  268    183    200     651     41.2   28.1   30.7  
+gpt-4o-2024-11-20         616    488    528     1632    37.7   29.9   32.4  
+o1-2024-12-17             236    220    217     673     35.1   32.7   32.2  
+qwen2.5-coder-32b-instruct 196    200    286     682     28.7   29.3   41.9  
+qwen2.5-72b-instruct      175    219    262     656     26.7   33.4   39.9  
+gemini-2.0-flash-001      174    256    280     710     24.5   36.1   39.4  
+gpt-4o-mini-2024-07-18    159    220    333     712     22.3   30.9   46.8  
+llama-3.3-70b-instruct-bf16-hyperbolic 114    171    315     600     19.0   28.5   52.5  
+
+sonnet4 (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        538    37     159     734     73.3   5.0    21.7  
+o1-mini-2024-09-12        464    20     215     699     66.4   2.9    30.8  
+claude-3-5-sonnet-20241022 435    22     256     713     61.0   3.1    35.9  
+gemini-2.0-pro-exp-02-05  364    21     289     674     54.0   3.1    42.9  
+o1-2024-12-17             358    23     316     697     51.4   3.3    45.3  
+gpt-4o-2024-11-20         872    49     789     1710    51.0   2.9    46.1  
+claude-3-5-haiku-20241022 364    16     369     749     48.6   2.1    49.3  
+gemini-2.0-flash-001      331    30     374     735     45.0   4.1    50.9  
+qwen2.5-coder-32b-instruct 260    17     426     703     37.0   2.4    60.6  
+qwen2.5-72b-instruct      227    22     429     678     33.5   3.2    63.3  
+llama-3.3-70b-instruct-bf16-hyperbolic 175    16     432     623     28.1   2.6    69.3  
+gpt-4o-mini-2024-07-18    196    17     530     743     26.4   2.3    71.3  
+
+gemma_3_27b (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        475    54     205     734     64.7   7.4    27.9  
+claude-3-5-haiku-20241022 470    34     245     749     62.8   4.5    32.7  
+gemini-2.0-pro-exp-02-05  417    36     221     674     61.9   5.3    32.8  
+claude-3-5-sonnet-20241022 427    38     249     714     59.8   5.3    34.9  
+o1-mini-2024-09-12        399    37     263     699     57.1   5.3    37.6  
+o1-2024-12-17             381    38     278     697     54.7   5.5    39.9  
+gpt-4o-2024-11-20         768    152    790     1710    44.9   8.9    46.2  
+gemini-2.0-flash-001      328    36     371     735     44.6   4.9    50.5  
+qwen2.5-coder-32b-instruct 253    50     402     705     35.9   7.1    57.0  
+qwen2.5-72b-instruct      186    58     434     678     27.4   8.6    64.0  
+llama-3.3-70b-instruct-bf16-hyperbolic 145    45     434     624     23.2   7.2    69.6  
+gpt-4o-mini-2024-07-18    166    54     523     743     22.3   7.3    70.4  
+
+gemma_3_27b (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-haiku-20241022 550    7      192     749     73.4   0.9    25.6  
+claude-3-5-sonnet-20241022 514    22     178     714     72.0   3.1    24.9  
+gemini-2.0-pro-exp-02-05  459    23     192     674     68.1   3.4    28.5  
+o3-mini-2025-01-31        491    38     205     734     66.9   5.2    27.9  
+o1-mini-2024-09-12        441    18     240     699     63.1   2.6    34.3  
+o1-2024-12-17             379    16     302     697     54.4   2.3    43.3  
+gpt-4o-2024-11-20         744    69     896     1709    43.5   4.0    52.4  
+gemini-2.0-flash-001      311    27     397     735     42.3   3.7    54.0  
+qwen2.5-coder-32b-instruct 211    32     461     704     30.0   4.5    65.5  
+qwen2.5-72b-instruct      189    35     454     678     27.9   5.2    67.0  
+llama-3.3-70b-instruct-bf16-hyperbolic 133    30     461     624     21.3   4.8    73.9  
+gpt-4o-mini-2024-07-18    129    41     573     743     17.4   5.5    77.1  
+
+sonnet4 (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        526    36     172     734     71.7   4.9    23.4  
+o1-mini-2024-09-12        418    19     262     699     59.8   2.7    37.5  
+gemini-2.0-pro-exp-02-05  380    19     275     674     56.4   2.8    40.8  
+o1-2024-12-17             383    20     294     697     54.9   2.9    42.2  
+gpt-4o-2024-11-20         883    80     747     1710    51.6   4.7    43.7  
+claude-3-5-sonnet-20241022 361    32     321     714     50.6   4.5    45.0  
+claude-3-5-haiku-20241022 365    23     361     749     48.7   3.1    48.2  
+gemini-2.0-flash-001      348    29     358     735     47.3   3.9    48.7  
+qwen2.5-coder-32b-instruct 271    24     410     705     38.4   3.4    58.2  
+qwen2.5-72b-instruct      228    26     424     678     33.6   3.8    62.5  
+llama-3.3-70b-instruct-bf16-hyperbolic 201    19     404     624     32.2   3.0    64.7  
+gpt-4o-mini-2024-07-18    192    23     528     743     25.8   3.1    71.1  
+
+gpt_4o_mini (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 528    10     176     714     73.9   1.4    24.6  
+claude-3-5-haiku-20241022 541    0      208     749     72.2   0.0    27.8  
+o1-mini-2024-09-12        489    9      201     699     70.0   1.3    28.8  
+o3-mini-2025-01-31        464    21     249     734     63.2   2.9    33.9  
+gemini-2.0-pro-exp-02-05  377    9      288     674     55.9   1.3    42.7  
+gpt-4o-2024-11-20         863    38     809     1710    50.5   2.2    47.3  
+o1-2024-12-17             302    10     385     697     43.3   1.4    55.2  
+qwen2.5-coder-32b-instruct 275    17     413     705     39.0   2.4    58.6  
+gemini-2.0-flash-001      242    4      489     735     32.9   0.5    66.5  
+qwen2.5-72b-instruct      216    19     443     678     31.9   2.8    65.3  
+llama-3.3-70b-instruct-bf16-hyperbolic 161    8      455     624     25.8   1.3    72.9  
+gpt-4o-mini-2024-07-18    189    23     531     743     25.4   3.1    71.5  
+
+gpt_4o_mini (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-haiku-20241022 556    10     183     749     74.2   1.3    24.4  
+o1-mini-2024-09-12        459    10     230     699     65.7   1.4    32.9  
+claude-3-5-sonnet-20241022 465    16     233     714     65.1   2.2    32.6  
+o3-mini-2025-01-31        464    27     243     734     63.2   3.7    33.1  
+gemini-2.0-pro-exp-02-05  378    22     274     674     56.1   3.3    40.7  
+gpt-4o-2024-11-20         882    66     762     1710    51.6   3.9    44.6  
+o1-2024-12-17             305    18     374     697     43.8   2.6    53.7  
+gemini-2.0-flash-001      271    17     447     735     36.9   2.3    60.8  
+qwen2.5-coder-32b-instruct 244    29     432     705     34.6   4.1    61.3  
+qwen2.5-72b-instruct      216    30     432     678     31.9   4.4    63.7  
+gpt-4o-mini-2024-07-18    192    37     514     743     25.8   5.0    69.2  
+llama-3.3-70b-instruct-bf16-hyperbolic 147    22     455     624     23.6   3.5    72.9  
+
+gpt_4o (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        468    111    155     734     63.8   15.1   21.1  
+claude-3-5-sonnet-20241022 449    83     182     714     62.9   11.6   25.5  
+claude-3-5-haiku-20241022 414    68     267     749     55.3   9.1    35.6  
+o1-mini-2024-09-12        379    117    203     699     54.2   16.7   29.0  
+gemini-2.0-pro-exp-02-05  316    87     271     674     46.9   12.9   40.2  
+o1-2024-12-17             316    95     286     697     45.3   13.6   41.0  
+gpt-4o-2024-11-20         766    257    687     1710    44.8   15.0   40.2  
+gemini-2.0-flash-001      271    82     382     735     36.9   11.2   52.0  
+qwen2.5-coder-32b-instruct 224    80     401     705     31.8   11.3   56.9  
+qwen2.5-72b-instruct      196    91     391     678     28.9   13.4   57.7  
+llama-3.3-70b-instruct-bf16-hyperbolic 158    62     404     624     25.3   9.9    64.7  
+gpt-4o-mini-2024-07-18    158    99     486     743     21.3   13.3   65.4  
+
+glm_4_5v (without_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-sonnet-20241022 494    65     155     714     69.2   9.1    21.7  
+claude-3-5-haiku-20241022 494    64     190     748     66.0   8.6    25.4  
+o1-mini-2024-09-12        437    118    144     699     62.5   16.9   20.6  
+o3-mini-2025-01-31        398    164    171     733     54.3   22.4   23.3  
+gemini-2.0-pro-exp-02-05  322    125    224     671     48.0   18.6   33.4  
+gpt-4o-2024-11-20         672    284    751     1707    39.4   16.6   44.0  
+o1-2024-12-17             267    131    299     697     38.3   18.8   42.9  
+gemini-2.0-flash-001      228    118    388     734     31.1   16.1   52.9  
+qwen2.5-coder-32b-instruct 207    130    368     705     29.4   18.4   52.2  
+qwen2.5-72b-instruct      178    134    364     676     26.3   19.8   53.8  
+llama-3.3-70b-instruct-bf16-hyperbolic 130    89     405     624     20.8   14.3   64.9  
+gpt-4o-mini-2024-07-18    128    118    496     742     17.3   15.9   66.8  
+
+glm_4_5v (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+claude-3-5-haiku-20241022 439    87     223     749     58.6   11.6   29.8  
+o1-mini-2024-09-12        405    127    167     699     57.9   18.2   23.9  
+claude-3-5-sonnet-20241022 401    101    211     713     56.2   14.2   29.6  
+o3-mini-2025-01-31        396    169    168     733     54.0   23.1   22.9  
+gemini-2.0-pro-exp-02-05  283    142    249     674     42.0   21.1   36.9  
+gpt-4o-2024-11-20         710    321    678     1709    41.5   18.8   39.7  
+o1-2024-12-17             279    160    258     697     40.0   23.0   37.0  
+gemini-2.0-flash-001      245    155    334     734     33.4   21.1   45.5  
+qwen2.5-coder-32b-instruct 206    157    339     702     29.3   22.4   48.3  
+qwen2.5-72b-instruct      181    158    338     677     26.7   23.3   49.9  
+llama-3.3-70b-instruct-bf16-hyperbolic 131    116    374     621     21.1   18.7   60.2  
+gpt-4o-mini-2024-07-18    122    161    459     742     16.4   21.7   61.9  
+
+gpt_4o (with_execution):
+Model                     Wins   Ties   Losses  Total   Win%    Tie%    Loss%  
+--------------------------------------------------------------------------------
+o3-mini-2025-01-31        519    54     161     734     70.7   7.4    21.9  
+claude-3-5-haiku-20241022 429    43     277     749     57.3   5.7    37.0  
+claude-3-5-sonnet-20241022 404    44     266     714     56.6   6.2    37.3  
+o1-mini-2024-09-12        392    49     258     699     56.1   7.0    36.9  
+gemini-2.0-pro-exp-02-05  359    35     280     674     53.3   5.2    41.5  
+o1-2024-12-17             354    48     295     697     50.8   6.9    42.3  
+gpt-4o-2024-11-20         856    132    722     1710    50.1   7.7    42.2  
+gemini-2.0-flash-001      293    55     387     735     39.9   7.5    52.7  
+qwen2.5-coder-32b-instruct 239    46     420     705     33.9   6.5    59.6  
+qwen2.5-72b-instruct      214    44     420     678     31.6   6.5    61.9  
+llama-3.3-70b-instruct-bf16-hyperbolic 175    43     406     624     28.0   6.9    65.1  
+gpt-4o-mini-2024-07-18    168    65     510     743     22.6   8.7    68.6  
+
+
+Ranking Interpretation:
+------------------------------
+• Human vs Model Correlations: Higher values indicate better alignment with human preferences
+• Higher correlation coefficients indicate better agreement between judge models
+• Significant correlations (p < 0.05) suggest reliable agreement patterns
+• 'n' represents the number of common models evaluated by both judges
+• With Execution: Judges have access to model outputs when making decisions
+• Without Execution: Judges make decisions based only on prompts and responses
+• Win/Tie/Loss Statistics: Shows performance of each model in head-to-head comparisons
+• Win% = Wins / Total battles, higher values indicate better performance

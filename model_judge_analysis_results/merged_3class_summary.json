@@ -1,0 +1,642 @@
+{
+  "evaluation_timestamp": "2025-09-23T03:06:07.836087",
+  "evaluation_type": "MERGED_3_CLASS_EVALUATION",
+  "description": "vote_left, vote_right, vote_uncertain (tie+both_bad merged)",
+  "data_source": "Hugging Face cached data",
+  "systems": {
+    "gpt_4_1 (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 117,
+      "judge_model": "gpt_4_1",
+      "output_mode": "with_execution"
+    },
+    "gpt_4_1 (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 88,
+      "judge_model": "gpt_4_1",
+      "output_mode": "without_execution"
+    },
+    "OpenGVLab_InternVL3_38B (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 121,
+      "judge_model": "OpenGVLab_InternVL3_38B",
+      "output_mode": "with_execution"
+    },
+    "OpenGVLab_InternVL3_38B (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 83,
+      "judge_model": "OpenGVLab_InternVL3_38B",
+      "output_mode": "without_execution"
+    },
+    "OpenGVLab_InternVL3_78B (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 119,
+      "judge_model": "OpenGVLab_InternVL3_78B",
+      "output_mode": "with_execution"
+    },
+    "OpenGVLab_InternVL3_78B (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 87,
+      "judge_model": "OpenGVLab_InternVL3_78B",
+      "output_mode": "without_execution"
+    },
+    "gpt_4_1_mini (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 108,
+      "judge_model": "gpt_4_1_mini",
+      "output_mode": "without_execution"
+    },
+    "gpt_4_1_mini (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 111,
+      "judge_model": "gpt_4_1_mini",
+      "output_mode": "with_execution"
+    },
+    "sonnet37v1 (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 127,
+      "judge_model": "sonnet37v1",
+      "output_mode": "without_execution"
+    },
+    "sonnet37v1 (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 139,
+      "judge_model": "sonnet37v1",
+      "output_mode": "with_execution"
+    },
+    "qwen2_5_vl_32b (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 85,
+      "judge_model": "qwen2_5_vl_32b",
+      "output_mode": "without_execution"
+    },
+    "qwen2_5_vl_32b (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 144,
+      "judge_model": "qwen2_5_vl_32b",
+      "output_mode": "with_execution"
+    },
+    "XiaomiMiMo_MiMo_VL_7B_RL (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 176,
+      "judge_model": "XiaomiMiMo_MiMo_VL_7B_RL",
+      "output_mode": "with_execution"
+    },
+    "XiaomiMiMo_MiMo_VL_7B_RL (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 122,
+      "judge_model": "XiaomiMiMo_MiMo_VL_7B_RL",
+      "output_mode": "without_execution"
+    },
+    "qwen2_5_vl_72b (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 102,
+      "judge_model": "qwen2_5_vl_72b",
+      "output_mode": "without_execution"
+    },
+    "qwen2_5_vl_72b (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 156,
+      "judge_model": "qwen2_5_vl_72b",
+      "output_mode": "with_execution"
+    },
+    "sonnet35v2 (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 48,
+      "judge_model": "sonnet35v2",
+      "output_mode": "without_execution"
+    },
+    "sonnet35v2 (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 35,
+      "judge_model": "sonnet35v2",
+      "output_mode": "with_execution"
+    },
+    "moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 177,
+      "judge_model": "moonshotai_Kimi_VL_A3B_Thinking_2506",
+      "output_mode": "without_execution"
+    },
+    "moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 204,
+      "judge_model": "moonshotai_Kimi_VL_A3B_Thinking_2506",
+      "output_mode": "with_execution"
+    },
+    "sonnet4 (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 33,
+      "judge_model": "sonnet4",
+      "output_mode": "without_execution"
+    },
+    "sonnet4 (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 55,
+      "judge_model": "sonnet4",
+      "output_mode": "with_execution"
+    },
+    "gemma_3_27b (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 110,
+      "judge_model": "gemma_3_27b",
+      "output_mode": "with_execution"
+    },
+    "gemma_3_27b (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 51,
+      "judge_model": "gemma_3_27b",
+      "output_mode": "without_execution"
+    },
+    "gpt_4o_mini (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 28,
+      "judge_model": "gpt_4o_mini",
+      "output_mode": "without_execution"
+    },
+    "gpt_4o_mini (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 54,
+      "judge_model": "gpt_4o_mini",
+      "output_mode": "with_execution"
+    },
+    "gpt_4o (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 115,
+      "judge_model": "gpt_4o",
+      "output_mode": "without_execution"
+    },
+    "gpt_4o (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 88,
+      "judge_model": "gpt_4o",
+      "output_mode": "with_execution"
+    },
+    "glm_4_5v (without_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 140,
+      "judge_model": "glm_4_5v",
+      "output_mode": "without_execution"
+    },
+    "glm_4_5v (with_execution)": {
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 170,
+      "judge_model": "glm_4_5v",
+      "output_mode": "with_execution"
+    }
+  },
+  "ranking_by_accuracy": [
+    {
+      "rank": 1,
+      "system": "gpt_4_1 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 117
+    },
+    {
+      "rank": 2,
+      "system": "gpt_4_1 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 88
+    },
+    {
+      "rank": 3,
+      "system": "OpenGVLab_InternVL3_38B (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 121
+    },
+    {
+      "rank": 4,
+      "system": "OpenGVLab_InternVL3_38B (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 83
+    },
+    {
+      "rank": 5,
+      "system": "OpenGVLab_InternVL3_78B (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 119
+    },
+    {
+      "rank": 6,
+      "system": "OpenGVLab_InternVL3_78B (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 87
+    },
+    {
+      "rank": 7,
+      "system": "gpt_4_1_mini (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 108
+    },
+    {
+      "rank": 8,
+      "system": "gpt_4_1_mini (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 111
+    },
+    {
+      "rank": 9,
+      "system": "sonnet37v1 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 127
+    },
+    {
+      "rank": 10,
+      "system": "sonnet37v1 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 139
+    },
+    {
+      "rank": 11,
+      "system": "qwen2_5_vl_32b (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 85
+    },
+    {
+      "rank": 12,
+      "system": "qwen2_5_vl_32b (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 144
+    },
+    {
+      "rank": 13,
+      "system": "XiaomiMiMo_MiMo_VL_7B_RL (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 176
+    },
+    {
+      "rank": 14,
+      "system": "XiaomiMiMo_MiMo_VL_7B_RL (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 122
+    },
+    {
+      "rank": 15,
+      "system": "qwen2_5_vl_72b (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 102
+    },
+    {
+      "rank": 16,
+      "system": "qwen2_5_vl_72b (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 156
+    },
+    {
+      "rank": 17,
+      "system": "sonnet35v2 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 48
+    },
+    {
+      "rank": 18,
+      "system": "sonnet35v2 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 35
+    },
+    {
+      "rank": 19,
+      "system": "moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 177
+    },
+    {
+      "rank": 20,
+      "system": "moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 204
+    },
+    {
+      "rank": 21,
+      "system": "sonnet4 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 33
+    },
+    {
+      "rank": 22,
+      "system": "sonnet4 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 55
+    },
+    {
+      "rank": 23,
+      "system": "gemma_3_27b (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 110
+    },
+    {
+      "rank": 24,
+      "system": "gemma_3_27b (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 51
+    },
+    {
+      "rank": 25,
+      "system": "gpt_4o_mini (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 28
+    },
+    {
+      "rank": 26,
+      "system": "gpt_4o_mini (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 54
+    },
+    {
+      "rank": 27,
+      "system": "gpt_4o (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 115
+    },
+    {
+      "rank": 28,
+      "system": "gpt_4o (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 88
+    },
+    {
+      "rank": 29,
+      "system": "glm_4_5v (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 140
+    },
+    {
+      "rank": 30,
+      "system": "glm_4_5v (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 170
+    }
+  ],
+  "ranking_by_macro_f1": [
+    {
+      "rank": 1,
+      "system": "gpt_4_1 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 117
+    },
+    {
+      "rank": 2,
+      "system": "gpt_4_1 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 88
+    },
+    {
+      "rank": 3,
+      "system": "OpenGVLab_InternVL3_38B (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 121
+    },
+    {
+      "rank": 4,
+      "system": "OpenGVLab_InternVL3_38B (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 83
+    },
+    {
+      "rank": 5,
+      "system": "OpenGVLab_InternVL3_78B (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 119
+    },
+    {
+      "rank": 6,
+      "system": "OpenGVLab_InternVL3_78B (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 87
+    },
+    {
+      "rank": 7,
+      "system": "gpt_4_1_mini (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 108
+    },
+    {
+      "rank": 8,
+      "system": "gpt_4_1_mini (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 111
+    },
+    {
+      "rank": 9,
+      "system": "sonnet37v1 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 127
+    },
+    {
+      "rank": 10,
+      "system": "sonnet37v1 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 139
+    },
+    {
+      "rank": 11,
+      "system": "qwen2_5_vl_32b (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 85
+    },
+    {
+      "rank": 12,
+      "system": "qwen2_5_vl_32b (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 144
+    },
+    {
+      "rank": 13,
+      "system": "XiaomiMiMo_MiMo_VL_7B_RL (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 176
+    },
+    {
+      "rank": 14,
+      "system": "XiaomiMiMo_MiMo_VL_7B_RL (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 122
+    },
+    {
+      "rank": 15,
+      "system": "qwen2_5_vl_72b (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 102
+    },
+    {
+      "rank": 16,
+      "system": "qwen2_5_vl_72b (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 156
+    },
+    {
+      "rank": 17,
+      "system": "sonnet35v2 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 48
+    },
+    {
+      "rank": 18,
+      "system": "sonnet35v2 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 35
+    },
+    {
+      "rank": 19,
+      "system": "moonshotai_Kimi_VL_A3B_Thinking_2506 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 177
+    },
+    {
+      "rank": 20,
+      "system": "moonshotai_Kimi_VL_A3B_Thinking_2506 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 204
+    },
+    {
+      "rank": 21,
+      "system": "sonnet4 (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 33
+    },
+    {
+      "rank": 22,
+      "system": "sonnet4 (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 55
+    },
+    {
+      "rank": 23,
+      "system": "gemma_3_27b (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 110
+    },
+    {
+      "rank": 24,
+      "system": "gemma_3_27b (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 51
+    },
+    {
+      "rank": 25,
+      "system": "gpt_4o_mini (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 28
+    },
+    {
+      "rank": 26,
+      "system": "gpt_4o_mini (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 54
+    },
+    {
+      "rank": 27,
+      "system": "gpt_4o (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 115
+    },
+    {
+      "rank": 28,
+      "system": "gpt_4o (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 88
+    },
+    {
+      "rank": 29,
+      "system": "glm_4_5v (without_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 140
+    },
+    {
+      "rank": 30,
+      "system": "glm_4_5v (with_execution)",
+      "accuracy": 1.0,
+      "macro_f1_score": 0.3333333333333333,
+      "n_samples": 170
+    }
+  ]
+}
